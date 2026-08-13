@@ -234,6 +234,10 @@ function renderArticle(a) {
         <a href="#category-${a.category}" style="color:var(--color-accent)">${catName}</a>
       </div>
       <h1 class="article-title">${title}</h1>
+      ${a.hero ? `
+      <div class="article-hero">
+        <img src="${a.hero}" alt="${title}" loading="lazy" />
+      </div>` : ''}
       <div class="article-actions">
         <button class="action-btn" onclick="readArticle('${a.id}')">\u{1F50A} ${lang === 'zh' ? '朗读' : 'Read'}</button>
         <button class="action-btn" onclick="shareArticle('${a.id}')">\u2B06\uFE0F ${T('share')}</button>
@@ -243,6 +247,7 @@ function renderArticle(a) {
       <div class="article-body">
         <p class="article-lead">${a.desc?.[lang] || a.desc?.en || ''}</p>
         ${contentHtml}
+        ${renderInlineImages(a)}
         ${renderCallouts(a)}
         ${renderExperiments(a)}
       </div>
@@ -261,6 +266,15 @@ function renderArticle(a) {
       ` : ''}
     </article>
   `;
+}
+
+// ===== Inline Images =====
+function renderInlineImages(a) {
+  var imgs = a.images || [];
+  if (!imgs.length) return '';
+  return '<div class="inline-images">' + imgs.map(function(url) {
+    return '<figure class="inline-figure"><img src="' + url + '" alt="" loading="lazy" /></figure>';
+  }).join('') + '</div>';
 }
 
 // ===== Callout (Myth Check) =====
