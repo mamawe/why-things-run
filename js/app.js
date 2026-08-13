@@ -146,6 +146,9 @@ function getRoute() {
   if (hash.startsWith('#category-')) {
     return { page: 'home', category: hash.replace('#category-', '') };
   }
+  if (hash === '#grownups' || hash === '#for-grownups') {
+    return { page: 'grownups' };
+  }
   return { page: 'home' };
 }
 
@@ -164,6 +167,9 @@ function render() {
     } else {
       main.innerHTML = `<div class="page-notfound"><h2>404</h2><p>文章未找到。<a href="#home">${T('home')}</a></p></div>`;
     }
+  } else if (route.page === 'grownups') {
+    main.innerHTML = renderGrownupsPage();
+    window.scrollTo(0, 0);
   } else {
     if (route.category && route.category !== 'all') {
       currentCategory = route.category;
@@ -173,6 +179,76 @@ function render() {
     window.scrollTo(0, 0);
   }
   updateStaticText();
+  updateNavActiveState(route);
+}
+
+function updateNavActiveState(route) {
+  // Update active nav styling
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.classList.remove('active');
+  });
+  if (route.page === 'home') {
+    document.querySelector('.nav-all-articles')?.classList.add('active');
+  } else if (route.page === 'grownups') {
+    document.querySelector('.nav-for-grownups')?.classList.add('active');
+  }
+}
+
+function renderGrownupsPage() {
+  return `
+    <div class="grownups-page">
+      <div class="grownups-hero">
+        <h1>${currentLang === 'zh' ? '家长导读' : 'For Grownups'}</h1>
+        <p class="grownups-subtitle">${currentLang === 'zh' 
+          ? '这里有一些方法，帮助你在读完文章后和孩子继续探索。' 
+          : 'Here are ways to continue exploring after reading with your child.'}</p>
+      </div>
+      <div class="grownups-tips">
+        <div class="grownup-tip-card">
+          <div class="tip-icon">\u{1F4AC}</div>
+          <h3>${currentLang === 'zh' ? '多追问' : 'Ask more'}</h3>
+          <p>${currentLang === 'zh' 
+            ? '每读完一段，问孩子：「你觉得为什么呢？」让他们先猜，再看答案。' 
+            : 'After each section, ask: "What do you think?" Let them guess before reading on.'}</p>
+        </div>
+        <div class="grownup-tip-card">
+          <div class="tip-icon">\u{1F50D}</div>
+          <h3>${currentLang === 'zh' ? '动手试试' : 'Try it'}</h3>
+          <p>${currentLang === 'zh' 
+            ? '每篇文章底部都有「小实验」环节。准备材料，和孩子一起做。' 
+            : 'Each article has a "Try it" section. Grab the materials and test it together.'}</p>
+        </div>
+        <div class="grownup-tip-card">
+          <div class="tip-icon">\u{1F517}</div>
+          <h3>${currentLang === 'zh' ? '扩展联系' : 'Connect'}</h3>
+          <p>${currentLang === 'zh' 
+            ? '读完不要停。继续问：「我们今天遇到的现象，和这篇文章有什么相似？」' 
+            : 'Don\'t stop at reading. Ask: "Where do we see something like this every day?"'}</p>
+        </div>
+        <div class="grownup-tip-card">
+          <div class="tip-icon">\u{1F4DA}</div>
+          <h3>${currentLang === 'zh' ? '延伸阅读' : 'Read more'}</h3>
+          <p>${currentLang === 'zh' 
+            ? '每篇文章末尾都有「继续阅读」推荐同主题内容。一连串读下去，形成知识脉络。' 
+            : 'At the end of each article are related links. Follow them to build connections.'}</p>
+        </div>
+      </div>
+      <div class="grownups-categories">
+        <h2>${currentLang === 'zh' ? '按类别浏览' : 'Browse by Category'}</h2>
+        <div class="cat-quick-grid">
+          ${Object.entries(categoryMap).map(([k, v]) => `
+            <a href="#category-${k}" class="cat-quick-card" style="--accent: var(--color-${k}, #888)">
+              <span class="cat-quick-name">${v[currentLang] || v.en}</span>
+              <span class="cat-quick-count">${articles.filter(a => a.category === k).length}</span>
+            </a>
+          `).join('')}
+        </div>
+      </div>
+      <div class="grownups-actions">
+        <a href="#home" class="btn-primary">${currentLang === 'zh' ? '查看全部文章' : 'See all articles'}</a>
+      </div>
+    </div>
+  `;
 }
 
 // ===== Article List =====
@@ -228,16 +304,16 @@ function renderArticle(a) {
     .filter(x => x.category === a.category && x.id !== a.id)
     .slice(0, 1);
 
+  // Use a category-themed gradient hero banner
+  const catGradientHero = renderCatHero(a.category, title);
+
   return `
     <article class="article-detail">
       <div class="article-breadcrumb">
-        <a href="#category-${a.category}" style="color:var(--color-accent)">${catName}</a>
+        <a href="#category-${a.category}" style="color:var(--color-${a.category}, var(--color-accent))">${catName}</a>
       </div>
       <h1 class="article-title">${title}</h1>
-      ${a.hero ? `
-      <div class="article-hero">
-        <img src="${a.hero}" alt="${title}" loading="lazy" />
-      </div>` : ''}
+      ${catGradientHero}
       <div class="article-actions">
         <button class="action-btn" onclick="readArticle('${a.id}')">\u{1F50A} ${lang === 'zh' ? '朗读' : 'Read'}</button>
         <button class="action-btn" onclick="shareArticle('${a.id}')">\u2B06\uFE0F ${T('share')}</button>
@@ -268,13 +344,33 @@ function renderArticle(a) {
   `;
 }
 
+// ===== Category-themed Hero Banner =====
+function renderCatHero(category, title) {
+  const icons = {
+    physics: '\u269B\uFE0F',
+    chemistry: '\u{1F9EA}',
+    biology: '\u{1F9EB}',
+    astronomy: '\u{1F30C}',
+    technology: '\u{1F4BB}',
+    mathematics: '\u{1F9EE}',
+    society: '??',
+    history: '\u{1F4DC}',
+    earth: '\u{1F30D}',
+    medicine: '\u{1FA7A}',
+    everyday: '\u{1F4A1}',
+  };
+  const icon = icons[category] || '\u{1F4D6}';
+  return `
+    <div class="cat-hero-banner" data-cat="${category}">
+      <span class="cat-hero-icon">${icon}</span>
+      <span class="cat-hero-cat">${categoryMap[category]?.[currentLang] || category}</span>
+    </div>
+  `;
+}
+
 // ===== Inline Images =====
 function renderInlineImages(a) {
-  var imgs = a.images || [];
-  if (!imgs.length) return '';
-  return '<div class="inline-images">' + imgs.map(function(url) {
-    return '<figure class="inline-figure"><img src="' + url + '" alt="" loading="lazy" /></figure>';
-  }).join('') + '</div>';
+  return '';
 }
 
 // ===== Callout (Myth Check) =====
@@ -713,9 +809,16 @@ function startSimulation() {
     for (const n of nodes) {
       n.vx += (0 - n.x) * 0.005;
       n.vy += (0 - n.y) * 0.005;
-      // Damping
-      n.vx *= 0.85;
-      n.vy *= 0.85;
+      // Damping (stronger to prevent oscillation)
+      n.vx *= 0.7;
+      n.vy *= 0.7;
+      // Cap max velocity to prevent instability
+      const maxV = 8;
+      const v = Math.sqrt(n.vx * n.vx + n.vy * n.vy);
+      if (v > maxV) {
+        n.vx = (n.vx / v) * maxV;
+        n.vy = (n.vy / v) * maxV;
+      }
       // Skip being moved if dragged
       if (n === kgState.dragNode) continue;
       n.x += n.vx;

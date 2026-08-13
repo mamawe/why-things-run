@@ -821,3 +821,58 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
   .article-body { font-size: 1rem; }
   .callout { flex-direction: column; gap: 0.5rem; }
 }
+
+/* ===== Category Hero Banner ===== */
+.cat-hero-banner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+  background: linear-gradient(135deg, var(--cat-color, #eee) 0%, color-mix(in srgb, var(--cat-color, #eee) 60%, white) 100%);
+  color: #fff;
+  font-family: var(--font-serif);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.12);
+}
+[data-theme="dark"] .cat-hero-banner {
+  background: linear-gradient(135deg, var(--cat-color, #333) 0%, color-mix(in srgb, var(--cat-color, #333) 70%, black) 100%);
+}
+.cat-hero-icon { font-size: 2.5rem; }
+.cat-hero-cat { font-size: 1.2rem; letter-spacing: 0.05em; font-weight: 600; }
+.cat-hero-banner[data-cat="physics"] { --cat-color: #3b82f6; }
+.cat-hero-banner[data-cat="chemistry"] { --cat-color: #10b981; }
+.cat-hero-banner[data-cat="biology"] { --cat-color: #ec4899; }
+.cat-hero-banner[data-cat="astronomy"] { --cat-color: #8b5cf6; }
+.cat-hero-banner[data-cat="technology"] { --cat-color: #f59e0b; }
+.cat-hero-banner[data-cat="mathematics"] { --cat-color: #06b6d4; }
+.cat-hero-banner[data-cat="history"] { --cat-color: #a855f7; }
+.cat-hero-banner[data-cat="society"] { --cat-color: #f97316; }
+.cat-hero-banner[data-cat="earth"] { --cat-color: #84cc16; }
+.cat-hero-banner[data-cat="medicine"] { --cat-color: #ef4444; }
+.cat-hero-banner[data-cat="everyday"] { --cat-color: #6366f1; }
+
+/* ===== Grownups Page ===== */
+.grownups-page { max-width: var(--content-width); margin: 0 auto; padding: 2rem 1rem; }
+.grownups-hero { text-align: center; margin-bottom: 3rem; }
+.grownups-hero h1 { font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 0.5rem; }
+.grownups-subtitle { color: var(--color-text-secondary); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+.grownups-tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+.grownup-tip-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; padding: 1.5rem; transition: transform 0.2s, box-shadow 0.2s; }
+.grownup-tip-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.tip-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+.grownup-tip-card h3 { font-family: var(--font-serif); margin-bottom: 0.5rem; }
+.grownup-tip-card p { color: var(--color-text-secondary); line-height: 1.6; }
+.grownups-categories h2 { font-family: var(--font-serif); margin-bottom: 1rem; }
+.cat-quick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; margin-bottom: 2rem; }
+.cat-quick-card { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--accent); border-radius: 8px; text-decoration: none; color: var(--color-text); font-weight: 500; transition: background 0.15s; }
+.cat-quick-card:hover { background: color-mix(in srgb, var(--accent) 8%, var(--color-surface)); }
+.cat-quick-count { color: var(--color-text-muted); font-size: 0.85rem; }
+.grownups-actions { text-align: center; margin-top: 2rem; }
+.btn-primary { display: inline-block; padding: 0.75rem 2rem; background: var(--color-accent); color: white; border-radius: 8px; text-decoration: none; font-weight: 600; transition: background 0.15s; }
+.btn-primary:hover { background: var(--color-accent-hover); }
+
+/* ===== Navigation Active State ===== */
+.nav-link { cursor: pointer; transition: color 0.15s; }
+.nav-link:hover { color: var(--color-accent); }
+.nav-link.active { color: var(--color-accent); font-weight: 500; border-bottom: 2px solid var(--color-accent); }
