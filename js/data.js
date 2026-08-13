@@ -22,8 +22,8 @@ const articles = [
       en: `You have been told that ice is slippery because your weight melts a thin layer of water, and that water acts as a lubricant. It is a neat explanation, and it is wrong — or at least not nearly enough. If pressure melting were the whole story, heavy boots on ice would be slippery and light trainers would not, because heavy boots concentrate more weight on a smaller area. They do not behave differently in that way. More tellingly, ice is slippery even when you are standing perfectly still, putting no extra pressure on it at all.</p><p>Another version says the friction of sliding across ice generates enough heat to melt a layer of water. That does happen, but it cannot be the beginning of the story: ice is slippery before anything starts moving.</p><p>The truth has been fought over for more than a century, and a reasonable picture is only now settling. The surface of ice is not quite the same as the ice underneath. Even well below freezing, the outermost layer of water molecules on ice is disordered and only loosely attached to the crystal lattice below. It is not fully liquid, but it is not fully solid either. Scientists call it a "quasi-liquid layer."</p><p>This layer exists because water molecules at the surface have nothing above them to bond to, so they arrange themselves less rigidly. The colder the ice, the thinner this layer becomes — about one nanometre at minus thirty degrees centigrade, a few nanometres at minus one degree. But even a single nanometre of disordered, slippery molecules is enough. When you step onto ice, your shoe or skate lands not on hard crystal but on this thin, messy, almost-liquid film.</p><p>That is the main answer. Pressure melting and friction melting still help once you start sliding, but the reason ice is slippery at all — even standing still — is that frost on the surface of a frozen pond has a built-in lubricant that should not exist according to the simple rules of freezing.</p><p>So the next time someone tells you ice is slippery because your shoes melt it, you can tell them the real answer: ice is slippery because its own surface does not want to be solid.`,
       zh: `你一定听过这样的解释：冰之所以滑，是因为你的体重会让表面薄薄一层冰融化成水，而这层水充当了润滑剂。这个解释听起来很合理，但它其实是错的——或者至少远远不够完整。如果压力融化是全部原因，那厚重的雪地靴在冰上应该比轻便的运动鞋更滑，因为厚重的靴子把重量集中在了更小的面积上。但实际上它们并没有这种区别。更有说服力的证据是：即使是完全静止地站在冰上，根本没有施加额外的压力，冰依然是滑的。</p><p>另一个版本说：在冰上滑动时产生的摩擦热会融化一层水。这个现象确实存在，但它不可能是滑动的起点——因为在任何东西开始移动之前，冰就已经是滑的了。</p><p>真正的答案在过去一百多年里一直争论不休，直到最近才逐渐清晰。冰的表面和冰的内部并不完全相同。即使在远低于冰点的温度下，冰最外层的水分子也是无序的，只是松散地附着在下方的晶体结构上。它不是完全液态的，但也不是完全固态的。科学家把它叫做"准液态层"。</p><p>这一层之所以存在，是因为表面的水分子上方没有其他分子可以和它们结合，所以它们的排列没有那么规整。温度越低，这层就越薄——在零下三十摄氏度时大约只有1纳米，在零下1摄氏度时则有几个纳米。但哪怕是只有几个分子厚度的无序滑腻层，也已经足够让你的鞋底打滑了。当你踏上冰面时，你的鞋或冰刀接触到的其实不是坚硬的晶体，而是这层薄薄的、混乱的、几乎是液态的膜。</p><p>这是主要的答案。压力融化和摩擦融化的确在你开始滑动后起了帮助作用，但冰之所以在你站着一动不动的时候也是滑的真正原因，是冻结池塘表面的那层霜自带了一种按照简单凝固规则本不该存在的润滑剂。</p><p>所以下次有人告诉你冰滑是因为你的鞋把它融化了，你可以告诉他真正的答案：冰之所以滑，是因为它的表面自己就不想当固体。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-is-ice-slippery/67185d465c.webp`,
+    images: [`images/why-is-ice-slippery/774f18ff6b.webp`, `images/why-is-ice-slippery/dfb6067478.webp`],
   },
   {
     id: `why-do-headphones-tangle`,
@@ -43,8 +43,8 @@ const articles = [
       en: `You fold the cable once, slip it into your pocket, walk a short while, pull it out, and it has tied itself into what looks like a fisherman's splice. Every time. You did not tie it. Nobody tied it. The string simply found the knot by itself, and mathematics says it had to.</p><p>This was not always understood. For decades, people said it was about the cable being shaken around and that the earpiece ends flailing about were hitting each other. Then in 2007, two physicists at the University of California decided to test it properly. They put strings in boxes, tumbled the boxes, and counted how many knots formed.</p><p>The results were unnerving. When a string was tumbled for just ten seconds, a knot appeared roughly half the time. By thirty seconds, the string was tangled ninety-five percent of the time. And when the researchers let the experiment run longer, the knots did not just multiply — they became more complicated.</p><p>The mechanism is simple to describe, even if your fingers never believe it. When a cord is jostled, it spontaneously forms loops. Once a loose end passes through a loop, you have a knot. If it passes the wrong way or tugs at the wrong moment, the knot tightens and locks in place.</p><p>Here is the uncomfortable part: short strings knot more than long ones. The physicists found that the sweet spot for tangling is a cord about forty to fifty centimetres from end to end — which is, by coincidence or by someone's quiet cruelty, the exact length of most headphone cables.</p><p>There are only two ways to stop it. The first is to make the cable very short, so there is not enough length for a loop to form and an end to pass through. The second is to make it very long, so the random walking of the free end takes an impossible time to reach the short, safe zone in the middle.</p><p>Everything between those two extremes, and everything in your pocket right now, is doomed by mathematics.`,
       zh: `你把线折一下放进口袋，走一小段路，掏出来一看——它自己打成了一个像是老水手才编得出的结。每次都是。你没打结。没有人打结。那根线是自己找到那个结的，而且数学告诉我们，它是必然会找到的。</p><p>这件事在过去并没有被真正理解。几十年来，人们说那是因为线在口袋里被晃来晃去，两个耳塞甩来甩去互相碰撞。直到2007年，加州大学的两位物理学家决定认真验证一下。他们把绳子在盒子里翻滚，统计有多少个结形成。</p><p>结果令人不安。绳子只翻滚了大约10秒，就有将近一半的时候出现了结。翻滚30秒后，绳子95%的情况下都是打结的。而当实验继续进行更长时间，结不仅越变越多——而且越来越复杂。</p><p>机理说起来简单，即使你的手指不这么觉得。当一根线被颠簸时，它会自发形成环。一旦线头穿过一个环，你就得到了一个结。如果它穿过了环的某个方向、又或者恰好在某个时刻收紧了，结就会锁死。</p><p>令人难以接受的部分是：越短的线越容易打结。物理学家发现最容易打结的长度大约是40到50厘米——而这，不知道是有人的恶意还是偶然，正是大多数耳机线的精确长度。</p><p>只有两种办法可以阻止它。第一种是把线做得很短，短到根本不够形成一个环线头再从中穿过。第二种是把线做得很长，长到线头随机游走永远也走不到中间那段危险区域。</p><p>而这两个极端之间的所有长度——包括此刻在你口袋里的那根——都在数学上是注定了的。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-do-headphones-tangle/67185d465c.webp`,
+    images: [`images/why-do-headphones-tangle/774f18ff6b.webp`, `images/why-do-headphones-tangle/dfb6067478.webp`],
   },
   {
     id: `why-does-a-spinning-coin-whirr`,
@@ -64,8 +64,8 @@ const articles = [
       en: `Set a coin on its edge and flick it to spin. At first it whirls smoothly, a silver disc spinning on a point. Then it begins to wobble, the rim dipping and rising, the sound shifting from a low hum to a rising buzz. The coin is slowing down, but the sound is climbing higher and faster — until, in a single instant, it flattens onto the table with a slap. Something strange has just happened.</p><p>The answer lies in how the coin's rotation splits itself. The coin starts spinning around its vertical axis, but that spin is unstable. Once it wobbles, the coin begins to precess — the axis of the spin starts to tilt and sweep out a cone shape, like a slowing top. As it does this, energy flows from the simple spinning motion into the precessing wobble.</p><p>Here is where it gets impossible. The rate of precession — how fast the coin's axis sweeps around the cone — gets faster and faster as the coin loses speed. The mathematics contains a division: as the spin rate drops toward zero, the precession rate heads toward infinity.</p><p>Of course, infinity does not happen in real life. The coin always hits the table before the number can reach infinity. But in that last fraction of a second, the wobble becomes a frantic buzz so fast your ear blends it into a single high-pitched whirr. The coin is slowing to a stop and the sound is trying to escape to infinity in the same breath.</p><p>The sound you hear is the coin's edge striking the table at different points around its cone of wobble. The faster the precession, the more times per second the edge hits the table — which is why the buzz climbs higher. In the final microseconds before the coin drops flat, the edge is striking the table hundreds of times per second.`,
       zh: `让一枚硬币立在桌面上，拨动它让它旋转。起初它平稳地旋转，一枚银色的圆盘绕着它的中心轴转动。然后它开始摇晃，边缘上下起伏，声音也从低低的嗡嗡声变成越来越高的唧唧声。硬币在减速，但声音却在攀升——直到某一瞬间，它突然「啪」的一声倒在桌上。刚才一定发生了什么奇怪的事。</p><p>答案藏在硬币如何分配自己的旋转能量上。硬币一开始绕着垂直轴旋转，但这种旋转状态并不稳定。一旦开始摇晃，硬币就开始了「进动」——旋转轴开始倾斜，绕着锥形轨道扫过，就像逐渐变慢的陀螺。在这个过程中，能量从简单的自转传递到了摇晃摆动之中。</p><p>然后，事情变得不可思议了。进动的速率——也就是硬币的旋转轴绕着锥形轨道扫过的速度——会随着硬币减速而越来越快。数学模型里有一个除法：当自转速率趋向于零时，进动速率趋向于无穷大。</p><p>当然，在真实世界里，无穷大并不会发生。硬币总会在那个数字达到无穷大之前倒在桌上。但在最后那一刹那，摇晃变成了疯狂的嗡鸣，快到你的耳朵把它融合成一个尖厉的「呜呜」声。硬币在趋于静止的那一刻，声音也同时在试图挣脱到无穷大。</p><p>你听到的声音，是硬币的边缘以不同位置不断敲击桌面。进动越快，每秒边缘敲击桌面的次数就越多——这就是嗡嗡声越来越高的原因。在硬币完全倒下的最后那几微秒里，边缘每秒敲击桌面数百次。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-does-a-spinning-coin-whirr/67185d465c.webp`,
+    images: [`images/why-does-a-spinning-coin-whirr/774f18ff6b.webp`, `images/why-does-a-spinning-coin-whirr/dfb6067478.webp`],
   },
   {
     id: `why-does-glue-stick`,
@@ -85,8 +85,8 @@ const articles = [
       en: `The word "sticky" is just a description of what glue does, not an explanation of how it does it. Saying glue sticks because it is sticky is like saying the sun is hot because it has heat — it shuffles the words around without telling you anything new. The real explanations for why glue works are several, and they operate at a scale so small that you will never feel them with your fingers.</p><p>The first is mechanical interlocking. Most surfaces that look smooth to your eye are landscapes of peaks and valleys under a microscope. Liquid glue flows into the tiny crevices on both surfaces. When it hardens, it has thousands of microscopic fingers reaching into both materials, locking them together the way a jigsaw piece locks into its neighbour.</p><p>The second is chemical bonding. Glue molecules can form weak bonds — Van der Waals forces, hydrogen bonds — with the molecules on the surface of the material. Each individual bond is impossibly weak. But a thin film of glue has trillions of molecules pressed against the surface. Trillions of impossibly weak forces add up to something you cannot pull apart with your hands.</p><p>The third is something called wettability. Good glue spreads itself out like a sheet of water, making contact with every microscopic bump on the surface. If the glue beads up like water on a waxed car, it touches only the highest peaks and the adhesion is poor. A glue that wets the surface properly makes contact with orders of magnitude more of it.</p><p>The last factor is what happens inside the glue as it hardens. Some glues — superglue, for instance — are liquids that contain small molecules. When exposed to moisture in the air, those small molecules link together into long chains. The glue turns from liquid to solid because its molecules have built themselves into enormous, tangled nets.</p><p>Every one of these forces relies on contact at the molecular scale. That is why glue works on almost anything — and why nothing sticky has ever been invented that works in a vacuum, where you cannot press two things into firm enough contact.`,
       zh: `「粘」这个字只是描述了胶水做了什么，并没有解释它是怎么做的。说胶水能粘住东西是因为它是粘的，就像说太阳很热是因为它有热量——只是把词语换了个顺序，并没有告诉你任何新东西。真正让胶水起了好作用的原理，有好几种，而且它们的作用尺度小到你的手指根本感觉不到。</p><p>第一种是「机械啮合」。在你眼里看起来很光滑的表面，放在显微镜下其实是一片山峰和山谷交织的地貌。液态胶水会渗入两个表面的微小缝隙。等它硬化之后，就有成千上万根微观的「手指」伸进了两种材料里，把它们锁定在一起——就像拼图块互相卡住那样。</p><p>第二种是「化学结合」。胶水的分子可以和材料表面的分子形成微弱的化学键——范德华力、氢键。每一个单独的键都弱到不可思议。但一层薄薄的胶水里有数万亿个分子紧贴在表面。数万亿个弱到不可思议的力加在一起，就变成了你用双手无法撕开的东西。</p><p>第三种叫做「润湿能力」。好的胶水会像水一样自己在表面铺展开来，和每一个微观凸起都紧密接触。如果胶水像打在打过蜡的汽车上的水珠那样凝聚成小水珠，那它只和最高处的几个山峰接触，粘附力就很差。而一种能充分润湿表面的胶水，接触面积会大上好几个数量级。</p><p>最后一个因素是胶水硬化时内部发生的变化。有些胶水——比如502——原本是含有小分子的液体。当暴露在空气中的湿气里时，这些小分子会互相连接成长链。胶水之所以从液体变成固体，是因为它的分子把自己编织成了巨大的、纠缠的网。</p><p>所有这些力都依赖分子尺度的接触。这就是为什么胶水几乎能粘住任何东西——也是为什么从来没有人能在真空里发明出真正粘得住的胶：因为在真空中，你无法把两样东西压得足够紧密。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-does-glue-stick/67185d465c.webp`,
+    images: [`images/why-does-glue-stick/774f18ff6b.webp`, `images/why-does-glue-stick/dfb6067478.webp`],
   },
   {
     id: `why-cant-we-feel-earth-spinning`,
@@ -106,8 +106,8 @@ const articles = [
       en: `At the equator, the Earth's surface is moving eastward at about 1,670 kilometres per hour — faster than sound travels through air. If a car accelerated that fast straight off, you would feel it in your stomach. If a plane moved that fast, you would feel a gentle pressure against your seat. Yet standing on the equator, you feel absolutely nothing.</p><p>The common answer is that "you move with the Earth, so you don't notice." That is true, but it is not the whole story. Consider this: if the Earth spun twice as fast — or a hundred times as fast — you absolutely would notice. There is something specific about the current speed that makes it invisible to your senses.</p><p>The real secret is not the speed itself. It is the rate at which the speed changes. You do not feel velocity; you feel changes in velocity — what physics calls acceleration. When a car accelerates, you are pushed back into your seat. When a lift starts to move upwards, your stomach drops. But in both cases, it is the change in motion, not the motion itself, that you feel.</p><p>The Earth does spin, and that spin does produce an acceleration: it keeps pulling you along a curved path rather than a straight line. But the Earth is enormous, so that curve is imperceptibly gentle. At the equator, the centripetal acceleration that keeps you on the curved ground is just 0.034 metres per second squared — about three hundredths the strength of gravity. Not enough to notice. Not even close.</p><p>The Earth also takes twenty-four hours to complete each rotation. That is agonisingly slow. The acceleration from any change in the Earth's rotation is so tiny that it has never registered on any human sense. If the Earth were a spinning wheel in a fairground, you would be flung off instantly. But it is the size of a planet, the rate of turning is absurdly low, and your inner ear — the organ that detects rotation — can only feel changes that happen within seconds or fractions of a second.</p><p>So the answer is not just that you move with the Earth. It is that a body this big, turning this slowly, produces changes too gentle for the slow, clumsy machinery of your inner ear to catch.`,
       zh: `在赤道，地球表面正以每小时大约1670公里的速度向东运动——比声音在空气中传播的速度还快。如果是一辆汽车以这个加速度从静止直接冲出去，你的胃会分明地感觉到。如果是一架飞机以这个速度前进，你会感到座椅靠背的轻微推力。然而站在赤道上，你什么都感觉不到。</p><p>最常见的解释是「你和地球一起转，所以你不会注意到。」这话没错，但不是全部事实。请想一想：如果地球转的速度快上一倍——或者快上一百倍——你一定会注意到。当前的这个速度之所以能让你的感官完全无感，是有特定原因的。</p><p>真正的秘密不在于速度本身，而在于速度的变化率。你感觉不到匀速运动，你感觉到的是速度的变更——物理学叫做「加速度」。汽车加速时，你被压在座椅靠背上。电梯开始上升时，你的胃有下坠感。但在两个例子里，你感受到的都是运动的改变，而不是运动本身。</p><p>地球确实在旋转，旋转确实会产生一个加速度：它使得你沿着一条曲线而不是直线运动。但地球实在太大了，这条曲线平缓得几乎无从察觉。在赤道上，让你保持在弯曲地面上的向心加速度只有0.034米每平方秒——大约只有重力的百分之三。远远不够让你注意到。</p><p>地球还需要整整24小时才完成一圈旋转。这慢得令人发指。地球自转产生的任何变化的加速度都太微弱了，人类的感觉器官从来都捕捉不到。如果地球是游乐场里那种飞转的轮盘，你早就被甩出去了。但它是一颗行星的大小，转速又低得离谱，而你那负责感知旋转的内耳器官——只能察觉在几秒或几分之一秒内发生的变化。</p><p>所以答案不只是「你和地球一起转」。真实答案是：一个如此庞大的物体以如此缓慢的速度旋转，产生的变化对于你那笨拙而迟钝的内耳来说太微弱了，根本抓不住。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-cant-we-feel-earth-spinning/67185d465c.webp`,
+    images: [`images/why-cant-we-feel-earth-spinning/774f18ff6b.webp`, `images/why-cant-we-feel-earth-spinning/dfb6067478.webp`],
   },
   {
     id: `why-does-a-mosquito-bite-itch`,
@@ -127,8 +127,8 @@ const articles = [
       en: `You do not feel the bite. When a mosquito lands on your arm and inserts its proboscis — a bundle of six tiny needles — you sleep right through it. It is only fifteen or twenty minutes later that a pink lump rises on your skin, hot and insufferably itchy. The mosquito is long gone. The battle is entirely between your body and itself.</p><p>The mosquito does not actually bite. It injects. When the insect's proboscis finds a blood vessel, it pumps a tiny amount of saliva into your skin before drawing blood. That saliva contains proteins your body has never seen before. Within seconds, your immune system is on high alert.</p><p>Your cells release a chemical called histamine. Its job is to increase blood flow to the area and open gaps between your cells, so that your defences can flood to the scene. The extra fluid is what makes the lump. The histamine stimulates your nerve endings directly, and those nerves send an unmistakable message to your brain: something here demands scratching.</p><p>Here is the strange part. The itch is not a signal from the bite. It is a side effect of your immune system doing its job. The same histamine that helps your defences reach the wound is accidentally tickling alarm bells in your nerves every time it does so.</p><p>The itch gets worse over the next day or two, then fades as your system clears the saliva proteins. But for some people, especially young children, the reaction can be extreme — great swellings, blistering, even a low fever. That is not the mosquito doing more damage. It is an immune system that overreacts to a tiny trespass.</p><p>Mosquitoes have been injecting saliva into other animals for a hundred million years. Your body's reaction is not a flaw — it is a feature. The itch is the price your immune system pays for being ready.`,
       zh: `你没有被咬的感觉。当蚊子落在你手臂上，把它的口器——一束由六根细小针管组成的结构——刺入皮肤时，你仍然在安睡。要到十五或二十分钟后，皮肤上才会鼓起一个粉红色的包，发烫，难以忍受地痒。蚊子早就飞走了。这场战斗完全是在你的身体内部进行的。</p><p>蚊子其实不是「咬你」，而是「注射」。当那根口器找到血管之后，它在吸血之前会先往你的皮肤里注入一点唾液。这些唾液里含有一些你的身体从未见过的蛋白质。不出几秒钟，你的免疫系统就进入了高度警戒。</p><p>你的细胞释放一种叫做「组胺」的化学物质。它的任务是增加那个区域的血流量、让细胞的间隙打开，好让你的防御力量涌向现场。多出来的液体形成了那个包。而组胺同时也直接刺激着你的神经末梢，这些神经向大脑发出一个明确的信号：这里需要抓挠。</p><p>奇怪的部分来了。痒不是来自叮咬本身。它是你免疫系统执行任务时产生的「副作用」。同一种帮助防御力量到达伤口的组胺，每次执行任务时都在无意间拨动了你神经的警报铃铛。</p><p>在接下来的两天里痒会逐渐变得更厉害，然后随着你的身体清除了那些唾液蛋白质而消退。但对某些人——尤其是小孩子——反应可能非常夸张——大片红肿、起水泡、甚至低烧。这不是蚊子造成了更大的伤害，而是一个免疫系统对微小的入侵反应过度了。</p><p>蚊子往其他动物体内注射唾液已经有一亿年了。你身体的反应不是缺陷——而是特性。痒是免疫系统为了时刻保持警惕而付出的代价。`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CNFmeMad_Z1nCLRo.webp`,
-    images: ["https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp", "https://science.ocaho.com/_astro/hero.6C1r9NOR_aUigN.webp"],
+    hero: `images/why-does-a-mosquito-bite-itch/67185d465c.webp`,
+    images: [`images/why-does-a-mosquito-bite-itch/774f18ff6b.webp`, `images/why-does-a-mosquito-bite-itch/dfb6067478.webp`],
   },
   {
     id: `why-a-rainbow-is-always-in-the-same-place`,
@@ -150,8 +150,8 @@ const articles = [
     },
     callouts_zh: [{"body": "等等——是吗？很多人以为彩虹是「挂在天上的」，就像一幅挂在墙上的画。但其实彩虹不在任何固定位置上——它是光的方向和你的眼睛合作产生的结果。彩虹没有位置，只有方向。"}],
     experiments_zh: [{"body": "自己在家里造一道彩虹：在阳光明媚的日子里，用浇花园的水管背对太阳朝空中喷水雾。你会看到水雾中出现一小道彩虹——而且无论你走到哪里，那道彩虹始终挂在你的头部影子的反方向。试试朝它走过去——它永远保持在相同的角度上。"}],
-    hero: `https://science.ocaho.com/_astro/hero.Dvv-E0rx_5ENYf.webp`,
-    images: ["https://science.ocaho.com/_astro/globe.CUbMKZEf_1Vy8ez.webp", "https://science.ocaho.com/_astro/fists.DeGr8Ek2_ZEOBF4.webp", "https://science.ocaho.com/_astro/hose.DAje1AkX_20mBgg.webp"],
+    hero: `images/why-a-rainbow-is-always-in-the-same-place/774f18ff6b.webp`,
+    images: [`images/why-a-rainbow-is-always-in-the-same-place/eab1042051.webp`, `images/why-a-rainbow-is-always-in-the-same-place/0d1493a378.webp`, `images/why-a-rainbow-is-always-in-the-same-place/267e3676a7.webp`],
   },
   {
     id: `why-a-whip-cracks`,
@@ -173,8 +173,8 @@ const articles = [
     },
     callouts_zh: [{"body": "等等——是吗？很多人以为鞭子发出的「啪」声是鞭子尾部「抽打」空气的声音，或者鞭子尖端击中了自己前方的某个东西。但其实鞭子尖端击中的什么都不是——它只是移动得比空气分子被推开的速度更快。那就是一次微型的飞机音爆，来自一根皮革绳子的尖端。"}],
     experiments_zh: [{"body": "找一条绳子和一个重的把手（比如一块木头），把它们做成一条长度至少两米的锥形鞭子。先在粗端系一个把手，然后试着在保证手腕不受伤的前提下全力挥动——你能听到一个比用普通绳子响亮得多的「啪」声。但请注意：鞭子的尖端速度很快，可能造成伤害，所以只在宽敞的室外练习。"}],
-    hero: `https://science.ocaho.com/_astro/hero.CTNvqi2M_1vNNtc.webp`,
-    images: ["https://science.ocaho.com/_astro/loop.BL0fJZIe_ZlaDqD.webp", "https://science.ocaho.com/_astro/shadow.BUboblpr_Z22nzB0.webp", "https://science.ocaho.com/_astro/balls.B9L_daxe_u7K3z.webp"],
+    hero: `images/why-a-whip-cracks/1bdf9b9c21.webp`,
+    images: [`images/why-a-whip-cracks/bb77c3fcb8.webp`, `images/why-a-whip-cracks/1aa66a7ebf.webp`, `images/why-a-whip-cracks/5b4790dde7.webp`],
   },
   {
     id: `why-birds-dont-fall-off-branches`,
@@ -196,8 +196,8 @@ const articles = [
     },
     callouts_zh: [{"body": "等等——是吗？很多人以为鸟的脚趾里有某种自动「锁定装置」，蹲下去就会牢牢锁紧。但2007年的实验表明，即使把相关的肌腱完全切除，鸟在栖木上睡觉也完全没问题。真正让鸟不掉下来的，是最简单的东西：让重心保持在栖木正上方的平衡。"}],
     experiments_zh: [{"body": "在家体验「被动平衡」：找一根粗壮的杆子或横杆，让一个朋友在杆子的一侧站起来，双脚的大脚趾和脚跟分别搭在杆子两侧，身体保持直立。现在让朋友只做最小的肌肉发力——大部分稳定性来自重心刚好位于杆子正上方的几何结构。这和鸟停在栖木上的原理是一样的。"}],
-    hero: `https://science.ocaho.com/_astro/hero.BJC2Yl0P_Z2wTvVC.webp`,
-    images: ["https://science.ocaho.com/_astro/roost.BtCdxS_l_1QWgas.webp", "https://science.ocaho.com/_astro/starling.dHUwdhQV_ZhIail.webp", "https://science.ocaho.com/_astro/ducks.D2DVOkVn_Z1eky5v.webp"],
+    hero: `images/why-birds-dont-fall-off-branches/518d3bb6ff.webp`,
+    images: [`images/why-birds-dont-fall-off-branches/035ddb91f9.webp`, `images/why-birds-dont-fall-off-branches/17bd0929c4.webp`, `images/why-birds-dont-fall-off-branches/75839fade8.webp`],
   },
   {
     id: `why-ten-days-vanished-in-1582`,
@@ -219,8 +219,8 @@ const articles = [
     },
     callouts_zh: [{"body": "等等——是吗？很多人以为那十天「消失」了，有人在1582年10月跳过了某些日子。但日历的改变并没有改变任何人的寿命——天体运行如故，太阳照常升起。改变的是我们给日期贴的标签。10月4日和10月15日之间的那十天从未被任何人的生活经历——它们只是在纸面上被删除了。"}],
     experiments_zh: [{"body": "感受日历积累误差的力量：拿出计算器，用365.25（儒略历年长）乘以1600（从公元前46年到1582年约1600年），再减去365.2422乘以1600。你会得到约12.5天——这就是1582年时儒略历比实际地球公转累积多出的大约天数（考虑到早期漏掉了一些闰年，实际纠正了10天）。"}],
-    hero: `https://science.ocaho.com/_astro/hero.C_y_rQyH_Z2dEVmD.webp`,
-    images: ["https://science.ocaho.com/_astro/equinox.DfcQtMp0_qFrt4.webp", "https://science.ocaho.com/_astro/decree.CwdRw0pq_2duEiC.webp", "https://science.ocaho.com/_astro/workings.BRWqnPJx_Z1cCiHD.webp"],
+    hero: `images/why-ten-days-vanished-in-1582/d7829eabda.webp`,
+    images: [`images/why-ten-days-vanished-in-1582/d6e0611b91.webp`, `images/why-ten-days-vanished-in-1582/78aa26727b.webp`, `images/why-ten-days-vanished-in-1582/826cea042b.webp`],
   },
   {
     id: `why-the-millennium-bridge-wobbled`,
@@ -242,8 +242,8 @@ const articles = [
     },
     callouts_zh: [{"body": "「等等——桥不是应该很结实的吗？」千禧桥的设计和建造完全符合规范。它不是豆腐渣工程，而是一个教科书般的案例，提醒工程师：规范覆盖不到的地方，才是真正的考验。"}],
     experiments_zh: [{"body": "【实验：用节拍器观察同步】准备3-5个节拍器（手机上的节拍器App也行），把它们放在一个可以轻松移动的平台上——比如一块放在网球或气球上的硬木板。把所有节拍器调到相同的速度，但让它们从不同的起始位置开始摆动。等待大约一分钟。它们会逐渐同步。如果改变平台的阻尼（比如在平台下方垫一本书），你会发现同步的速度会发生变化。这就是千禧桥上发生的事，只不过「平台」是桥面板，「节拍器」是行人的腿。"}],
-    hero: `https://science.ocaho.com/_astro/hero.DgjsnR9H_LgMKT.webp`,
-    images: ["https://science.ocaho.com/_astro/crowd.BqQnkVnJ_Z2kroAI.webp", "https://science.ocaho.com/_astro/soldiers.Bxbgx8Dg_VuRrp.webp", "https://science.ocaho.com/_astro/ruler.CsgxnhD7_yBlMp.webp"],
+    hero: `images/why-the-millennium-bridge-wobbled/1aba58d186.webp`,
+    images: [`images/why-the-millennium-bridge-wobbled/5e7c3fa7e7.webp`, `images/why-the-millennium-bridge-wobbled/3c7ce6aa22.webp`, `images/why-the-millennium-bridge-wobbled/eb4f0efafa.webp`],
   },
   {
     id: `why-the-other-queue-moves-faster`,
@@ -265,8 +265,8 @@ const articles = [
     },
     callouts_zh: [{"body": "「旁边的车道更快只是心理作用吧？」不，这次不是。日本研究者的传感器数据证实了：在真实的高速公路上，车流量更大的车道平均车速确实更低。物理和心理两头夹击，让你每次堵车都觉得隔壁更快——因为你确实处在一个更慢的车道上。"}],
     experiments_zh: [{"body": "【实验：用小球模拟冲击波】在桌子上紧密排列一排弹珠（或者其他小圆球），然后用另一颗弹珠从一端撞击它们。观察冲击从一端传到另一端的过程。现在想象每一颗弹珠都是一辆汽车，每一次碰撞都是一次刹车。当车流密集时，一次轻微的减速会像冲击波一样向后方传播——你在高速公路上经历的堵车，本质上就是这个现象的大规模版本。"}],
-    hero: `https://science.ocaho.com/_astro/hero.LxTfz_EW_3gpNB.webp`,
-    images: ["https://science.ocaho.com/_astro/checkout.D1ws-qAL_Z2cBGI4.webp", "https://science.ocaho.com/_astro/erlang.Cj1QYgdE_GRGwF.webp", "https://science.ocaho.com/_astro/stopwatch.CjqhBXwJ_Z2s7POP.webp"],
+    hero: `images/why-the-other-queue-moves-faster/67f41f93fb.webp`,
+    images: [`images/why-the-other-queue-moves-faster/280a27d0a0.webp`, `images/why-the-other-queue-moves-faster/e576de7364.webp`, `images/why-the-other-queue-moves-faster/752b88cbb8.webp`],
   },
   {
     id: `why-time-feels-faster-as-you-get-older`,
@@ -288,8 +288,8 @@ const articles = [
     },
     callouts_zh: [{"body": "「这是因为人老了所以时间变快了吧？」不，时间本身没有任何变化。你的一秒和牛顿的一秒一样长。真正变的是你的大脑记录信息的方式——年轻时大脑在「高清录像」，年长后在「省流压缩」。同样是60分钟，一个存了几千兆的数据，另一个只存了几千字节，回忆时的「长度感」当然不一样。"}],
     experiments_zh: [{"body": "【实验：记录一天的细节】今晚睡觉前，闭上眼睛试着回忆今天从早上到现在的每一个细节。你能记起多少件事？现在再回忆一下上周的今天——你能想起几件？你会发现，越近的一天记得越多（很正常），但越远的一天记得越少。如果那天恰好是平常的一天、做了平常的事，回忆起来几乎是空白。这就是「时间飞逝」的来源——不是时间本身快了，是记录少了。"}],
-    hero: `https://science.ocaho.com/_astro/hero.DRJJXMRF_Z34jvn.webp`,
-    images: ["https://science.ocaho.com/_astro/summer.OpC7b2DV_wAf1p.webp", "https://science.ocaho.com/_astro/falling.BHF_fC3L_QqTld.webp", "https://science.ocaho.com/_astro/walk.Ds13v7ak_1X7YY3.webp"],
+    hero: `images/why-time-feels-faster-as-you-get-older/19a2970dfd.webp`,
+    images: [`images/why-time-feels-faster-as-you-get-older/89782c8422.webp`, `images/why-time-feels-faster-as-you-get-older/f6012c19ce.webp`, `images/why-time-feels-faster-as-you-get-older/03d91ad7fd.webp`],
   },
   {
     id: `why-wet-sand-holds-its-shape`,
@@ -311,8 +311,8 @@ const articles = [
     },
     callouts_zh: [{"body": "「沙堡不就是因为水把沙子粘住了吗？」只说对了一半。水确实起到了粘合作用，但不是简单地「像胶水一样裹住沙粒」。水只是在沙粒接触的点上形成了微小的水桥，表面张力把这些桥拉紧，产生了一个指向沙粒中心的拉力。正是这个拉力——而不是「裹住」——让沙堡能站得稳。水多了，水桥消失，拉力也没了，沙堡就塌了。"}],
     experiments_zh: [{"body": "【实验：找出最佳水量】准备一杯干沙子（约200毫升）和一把小勺子。每次往沙子里加半勺水，搅拌均匀，然后试着用沙子捏一个球。如果球一碰就散，说明水还不够。继续一点一点加水，每次都捏一次球。你会发现，大概在加了2-3勺水（约10-15毫升）的时候，沙子突然就能成型了。继续加更多水，球又会变软、坍塌。记录下「刚好能成型」时的水量——大概只有沙子体积的5%左右。这就是毛细桥发挥最大力量的时刻。"}],
-    hero: `https://science.ocaho.com/_astro/hero.DTzVU7JJ_21Ejgf.webp`,
-    images: ["https://science.ocaho.com/_astro/grains.CNjDPB76_Z2k4p02.webp", "https://science.ocaho.com/_astro/dunes.voTWCi7w_ZU9KQL.webp", "https://science.ocaho.com/_astro/towers.wrG-vnPi_Zgsv4E.webp"],
+    hero: `images/why-wet-sand-holds-its-shape/36195f9979.webp`,
+    images: [`images/why-wet-sand-holds-its-shape/597788f6be.webp`, `images/why-wet-sand-holds-its-shape/d81694a8a4.webp`, `images/why-wet-sand-holds-its-shape/d5482f5333.webp`],
   },
   {
     id: `why-wifi-goes-through-walls`,
@@ -334,8 +334,8 @@ const articles = [
     },
     callouts_zh: [{"body": "一个直觉：把想象换成声音。一个低音大鼓的声波波长可以达到好几米，所以能轻松绕过墙角——你在大楼拐角处能听到鼓声，却不见其人。而激光笔的光束（波长几百纳米）连一厘米都绕不过去，只能打出一个清晰的光点。两者的区别，就是波长的区别。"}],
     experiments_zh: [{"body": "用手机测试波长与穿透的关系：把手机放在一个密闭的房间里，你走到室外，观察信号格数的变化。再试试用不同厚度的材料（一本薄书、一本厚字典、一叠铝箔纸、一盆水）挡在手机和路由器之间，看看不同材料对同一频段信号的阻挡效果有何不同。你会直观地发现：金属容器几乎完全阻挡 WiFi，而木头和塑料则要好得多。"}],
-    hero: `https://science.ocaho.com/_astro/hero.CbtSbVPJ_Z1lP1WR.webp`,
-    images: ["https://science.ocaho.com/_astro/wall.Bgy9nKqy_2hFT7n.webp", "https://science.ocaho.com/_astro/cage.DecOHOo8_Z1GYfAO.webp", "https://science.ocaho.com/_astro/foil.D1d0dBES_1kmKs7.webp"],
+    hero: `images/why-wifi-goes-through-walls/4492377c0b.webp`,
+    images: [`images/why-wifi-goes-through-walls/f1633e80c7.webp`, `images/why-wifi-goes-through-walls/150e1b680e.webp`, `images/why-wifi-goes-through-walls/0fb781d4f8.webp`],
   },
   {
     id: `why-hot-water-can-freeze-faster-than-cold`,
@@ -357,8 +357,8 @@ const articles = [
     },
     callouts_zh: [{"body": "历史上的共鸣：亚里士多德在公元前四世纪就写到「过去冬天，很多人为了把水更快地冷却，会先把水放在太阳底下晒热。但这种做法曾被用来证明冷水比热水先结冰，实验操作非常困难。」——这句话在两千多年后仍然是正确的。"}],
     experiments_zh: [{"body": "请家长协助完成姆潘巴实验：准备两个完全相同的塑料杯，分别装入等量（比如各100毫升）的温水和冷水（温差大约60至70摄氏度——温水温度不要超过70度以确保安全）。同时放入冰箱冷冻室。每隔五分钟观察一次哪个杯子里的水先开始结冰。多做几次实验你会发现结果并不总是热水先冻——这本身就说明了条件的敏感性。记录每次实验的初始温度、容器位置和结冰先后顺序，看看能否找到影响结果的因素。"}],
-    hero: `https://science.ocaho.com/_astro/hero.Alo5iIhv_Z1DTP9J.webp`,
-    images: ["https://science.ocaho.com/_astro/kitchen.Don49Olm_Z1nzcT1.webp", "https://science.ocaho.com/_astro/lecture.gGHATKQq_Z24vrMR.webp", "https://science.ocaho.com/_astro/trays.BdKXXqCS_Z1gE8ib.webp"],
+    hero: `images/why-hot-water-can-freeze-faster-than-cold/f69528006b.webp`,
+    images: [`images/why-hot-water-can-freeze-faster-than-cold/ea6a304888.webp`, `images/why-hot-water-can-freeze-faster-than-cold/8471095d6d.webp`, `images/why-hot-water-can-freeze-faster-than-cold/7ae2028d33.webp`],
   },
   {
     id: `why-we-have-fingerprints`,
@@ -380,8 +380,8 @@ const articles = [
     },
     callouts_zh: [{"body": "一个反直觉的事实：如果你把手指的嵴纹完全磨平（不是指临时磨损，而是嵴纹真的变平了），你抓东西会变得更牢靠。但代价是你的手指会失去大量关于表面质地的精细感知能力——就像摘掉了眼镜，看得更「清楚」了失去了细节。"}],
     experiments_zh: [{"body": "感知对比实验：闭上眼睛，让朋友把不同材质的物品放在你指尖——砂纸（先粗后细几块）、丝绸、棉布、塑料薄片、薄金属片。用手指非常缓慢地滑过每种材料的表面，尽量保持压力和速度均匀。然后试着只用拇指的指腹侧面（嵴纹较稀少的区域）重复这个对比。你会明显注意到，用正常的指纹面触滑时，能分辨出更细微的差别——这就是嵴纹在你毫不知情的情况下一直在做的事。"}],
-    hero: `https://science.ocaho.com/_astro/hero.7Q6tJ3kB_ZmvCWk.webp`,
-    images: ["https://science.ocaho.com/_astro/ridges.C52LBvly_Z1QGpJv.webp", "https://science.ocaho.com/_astro/galton.BgWKedd6_Q6cvD.webp", "https://science.ocaho.com/_astro/textures.OH5A5W3t_1MLYdI.webp"],
+    hero: `images/why-we-have-fingerprints/9868108b00.webp`,
+    images: [`images/why-we-have-fingerprints/1e40d0aa31.webp`, `images/why-we-have-fingerprints/f53cbbc60f.webp`, `images/why-we-have-fingerprints/750b266a18.webp`],
   },
   {
     id: `why-there-are-sixty-minutes-in-an-hour`,
@@ -403,8 +403,8 @@ const articles = [
     },
     callouts_zh: [{"body": "一个有趣的冷知识：阿拉伯数字「60」读作「sixty」，它的词源来自古英语「six tig」，意思是「六个十」。也就是说，英语的「六十」本身就坦白了它的来源——是10和6的乘法组合。而拉丁语中的「sexagesim」（第六十）则直接指向了这六十进制的古老根脉。"}],
     experiments_zh: [{"body": "用手指做60进制计数法：古巴比伦人的记数法基于60的一种方法是用拇指点触同一只手的其余4根手指的三个指节——每根手指有3个指节，4根手指一共12个指节。当一只手全部点完（数到12）后，伸出一只另一只手的一根手指作为「已经点完一轮」的标记。5根全部用完，也就是5×12=60。你可以在纸上画出你的双手，试着用这个方法数到60——体会一下古人如何在没有纸笔的情况下用身体完成60进制计算。"}],
-    hero: `https://science.ocaho.com/_astro/hero.Dj3bjXsQ_Z1NIWhl.webp`,
-    images: ["https://science.ocaho.com/_astro/scribe.BydA_zs-_Z27fzVq.webp", "https://science.ocaho.com/_astro/decimal.CwJxLB_t_Z1RXorr.webp", "https://science.ocaho.com/_astro/divisors.Bc7BFUr5_m5Fym.webp"],
+    hero: `images/why-there-are-sixty-minutes-in-an-hour/3bbfc5683f.webp`,
+    images: [`images/why-there-are-sixty-minutes-in-an-hour/5dc2fdd968.webp`, `images/why-there-are-sixty-minutes-in-an-hour/0db9618b67.webp`, `images/why-there-are-sixty-minutes-in-an-hour/4a211e27dc.webp`],
   },
   {
     id: `cpr-chest-compressions`,
@@ -424,8 +424,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CpXDU_YW_ZPcrIU.webp`,
-    images: ["https://science.ocaho.com/_astro/training.B1_h2fsy_ZAAAQ7.webp", "https://science.ocaho.com/_astro/lab.Cl5xUiNY_Z17PbIr.webp", "https://science.ocaho.com/_astro/bottle.CdD4rE3i_Z2lS8ka.webp"],
+    hero: `images/cpr-chest-compressions/401801493d.webp`,
+    images: [`images/cpr-chest-compressions/4b4c504cc3.webp`, `images/cpr-chest-compressions/ce675fc5de.webp`, `images/cpr-chest-compressions/158c369444.webp`],
   },
   {
     id: `hear-around-a-corner`,
@@ -445,8 +445,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CJQPnwF4_qKrti.webp`,
-    images: ["https://science.ocaho.com/_astro/hallway.BJO4lQyX_204KsC.webp", "https://science.ocaho.com/_astro/arago.m_NDR0E1_1gO4Oy.webp", "https://science.ocaho.com/_astro/tray.CASaHCJ-_ZD5auP.webp"],
+    hero: `images/hear-around-a-corner/0bd95d2db7.webp`,
+    images: [`images/hear-around-a-corner/515ed46eaf.webp`, `images/hear-around-a-corner/9405b21645.webp`, `images/hear-around-a-corner/c164dc6839.webp`],
   },
   {
     id: `how-a-chip-adds-without-counting`,
@@ -466,8 +466,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CBRTVtjn_Me6d3.webp`,
-    images: ["https://science.ocaho.com/_astro/relays.DbxjE-Z9_2bKPBJ.webp", "https://science.ocaho.com/_astro/eniac.DIpVz5KD_1Q599Q.webp", "https://science.ocaho.com/_astro/squares.az5dUvxv_Z24wPTc.webp"],
+    hero: `images/how-a-chip-adds-without-counting/9bcc2ec9e3.webp`,
+    images: [`images/how-a-chip-adds-without-counting/7760ba746e.webp`, `images/how-a-chip-adds-without-counting/d00e244c73.webp`, `images/how-a-chip-adds-without-counting/9893a8b775.webp`],
   },
   {
     id: `how-a-doctor-found-an-invisible-killer`,
@@ -487,8 +487,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DG19PA5u_Z1qaRo3.webp`,
-    images: ["https://science.ocaho.com/_astro/corridor.2TWQSKQL_Z1Pu2Ht.webp", "https://science.ocaho.com/_astro/lecture.BfUZugBM_Z1LCKE7.webp", "https://science.ocaho.com/_astro/bread.wUaIW5Rn_Z1pccCH.webp"],
+    hero: `images/how-a-doctor-found-an-invisible-killer/7ef52e03a4.webp`,
+    images: [`images/how-a-doctor-found-an-invisible-killer/735c18402e.webp`, `images/how-a-doctor-found-an-invisible-killer/415a30c378.webp`, `images/how-a-doctor-found-an-invisible-killer/ed4404887b.webp`],
   },
   {
     id: `how-a-touchscreen-knows-your-finger`,
@@ -508,8 +508,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CFLe3RMA_1xUrGN.webp`,
-    images: ["https://science.ocaho.com/_astro/grid.DDbm1bav_Z1GO6iF.webp", "https://science.ocaho.com/_astro/control.CNcNYXoE_Z2qf2jR.webp", "https://science.ocaho.com/_astro/bag.Cr7rWBk9_ZfghtF.webp"],
+    hero: `images/how-a-touchscreen-knows-your-finger/a8be9c7497.webp`,
+    images: [`images/how-a-touchscreen-knows-your-finger/bf278da84a.webp`, `images/how-a-touchscreen-knows-your-finger/1e1e985fbe.webp`, `images/how-a-touchscreen-knows-your-finger/843973b1b4.webp`],
   },
   {
     id: `how-a-young-sunflower-follows-the-sun`,
@@ -529,8 +529,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.D-Ka-UG2_502Nf.webp`,
-    images: ["https://science.ocaho.com/_astro/dots.CwdJ4Ju6_Z21qcje.webp", "https://science.ocaho.com/_astro/cupboard.CDy3X2W6_Z1hdGfv.webp", "https://science.ocaho.com/_astro/bee.BbqQuzSr_Z2lYiUc.webp"],
+    hero: `images/how-a-young-sunflower-follows-the-sun/002120fc8b.webp`,
+    images: [`images/how-a-young-sunflower-follows-the-sun/74a79cb9ab.webp`, `images/how-a-young-sunflower-follows-the-sun/612ade0c36.webp`, `images/how-a-young-sunflower-follows-the-sun/488752f698.webp`],
   },
   {
     id: `how-does-a-tree-lift-water`,
@@ -550,8 +550,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Br3jlnGd_Z1PSdNh.webp`,
-    images: ["https://science.ocaho.com/_astro/canopy.DRehefR3_2kTPtN.webp", "https://science.ocaho.com/_astro/poison.Ba8Kdeze_1I8nFC.webp", "https://science.ocaho.com/_astro/bottle.C3RzBLN8_298Qlr.webp"],
+    hero: `images/how-does-a-tree-lift-water/065054b639.webp`,
+    images: [`images/how-does-a-tree-lift-water/2e91384b61.webp`, `images/how-does-a-tree-lift-water/05b518e707.webp`, `images/how-does-a-tree-lift-water/17b5caafc2.webp`],
   },
   {
     id: `how-sunscreen-stops-sunburn`,
@@ -571,8 +571,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.B42ITUJ__2adMHE.webp`,
-    images: ["https://science.ocaho.com/_astro/subject.z_MJkR1L_fLxWQ.webp", "https://science.ocaho.com/_astro/mechanism.D8v8i0ah_2k12by.webp", "https://science.ocaho.com/_astro/history.BT1CXpu9_wzuEw.webp"],
+    hero: `images/how-sunscreen-stops-sunburn/b5e3b4f8b0.webp`,
+    images: [`images/how-sunscreen-stops-sunburn/32d4e31fc1.webp`, `images/how-sunscreen-stops-sunburn/4d90c1be4e.webp`, `images/how-sunscreen-stops-sunburn/798d0e3174.webp`],
   },
   {
     id: `how-we-know-what-stars-are-made-of`,
@@ -592,8 +592,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BuUjyN5X_Z1cnkot.webp`,
-    images: ["https://science.ocaho.com/_astro/veil.HJaNmS9R_Z2488A1.webp", "https://science.ocaho.com/_astro/payne.C9Q26EUY_ZswNtc.webp", "https://science.ocaho.com/_astro/cd.C1Gia4VZ_1728K3.webp"],
+    hero: `images/how-we-know-what-stars-are-made-of/0176090a81.webp`,
+    images: [`images/how-we-know-what-stars-are-made-of/dc686d62f6.webp`, `images/how-we-know-what-stars-are-made-of/f299c1568b.webp`, `images/how-we-know-what-stars-are-made-of/ce913ebfac.webp`],
   },
   {
     id: `how-your-phone-knows-where-it-is`,
@@ -613,8 +613,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DRmBN4AR_1sxIwT.webp`,
-    images: ["https://science.ocaho.com/_astro/bubbles.DddeYLe__m9SVs.webp", "https://science.ocaho.com/_astro/lab.hoQ41o93_rgUDK.webp", "https://science.ocaho.com/_astro/compass.B4D4E9BE_2fmyYR.webp"],
+    hero: `images/how-your-phone-knows-where-it-is/0b78045ce2.webp`,
+    images: [`images/how-your-phone-knows-where-it-is/f29f19378c.webp`, `images/how-your-phone-knows-where-it-is/6067b429f3.webp`, `images/how-your-phone-knows-where-it-is/4404ac80fe.webp`],
   },
   {
     id: `noise-canceling-headphones`,
@@ -634,8 +634,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.COi62MQb_Z21KjMK.webp`,
-    images: ["https://science.ocaho.com/_astro/cabin.BLFLuhJ8_Z11fQ82.webp", "https://science.ocaho.com/_astro/lueg.D2Vy2LWr_Z242UWo.webp", "https://science.ocaho.com/_astro/earcup.-_RRneqa_lbeBV.webp"],
+    hero: `images/noise-canceling-headphones/4fe5d29380.webp`,
+    images: [`images/noise-canceling-headphones/6b2a5c4be7.webp`, `images/noise-canceling-headphones/935203a008.webp`, `images/noise-canceling-headphones/bc2627c890.webp`],
   },
   {
     id: `why-a-bicycle-stays-up`,
@@ -655,8 +655,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.TqTZNn14_Z1guKmI.webp`,
-    images: ["https://science.ocaho.com/_astro/riderless.D7DnLGwu_Zo8VUN.webp", "https://science.ocaho.com/_astro/urb.DDszNl8T_Z27opXy.webp", "https://science.ocaho.com/_astro/saddle.BS_J6CQL_3w91X.webp"],
+    hero: `images/why-a-bicycle-stays-up/48c67e96b7.webp`,
+    images: [`images/why-a-bicycle-stays-up/099b3bf1c4.webp`, `images/why-a-bicycle-stays-up/2065780a8d.webp`, `images/why-a-bicycle-stays-up/5caa360d2c.webp`],
   },
   {
     id: `why-a-bruise-turns-green-then-yellow`,
@@ -676,8 +676,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.uq_s624e_Z1pP9ok.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.C3x27NAv_ZMvR2G.webp", "https://science.ocaho.com/_astro/history.CbafaA2h_1QiGHT.webp", "https://science.ocaho.com/_astro/subject.YUm7cN2S_2ufrnq.webp"],
+    hero: `images/why-a-bruise-turns-green-then-yellow/8a4321e0f9.webp`,
+    images: [`images/why-a-bruise-turns-green-then-yellow/0876eb04da.webp`, `images/why-a-bruise-turns-green-then-yellow/94974b40ec.webp`, `images/why-a-bruise-turns-green-then-yellow/a46136d301.webp`],
   },
   {
     id: `why-a-cake-needs-baking-powder`,
@@ -697,8 +697,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BbyyXZpC_1KkOFM.webp`,
-    images: ["https://science.ocaho.com/_astro/batter.C4mhad8m_1HHKuS.webp", "https://science.ocaho.com/_astro/fizz.BKuVsydJ_XqOad.webp", "https://science.ocaho.com/_astro/horsford.CNuRvP9H_ZU1wmy.webp"],
+    hero: `images/why-a-cake-needs-baking-powder/4687b369f5.webp`,
+    images: [`images/why-a-cake-needs-baking-powder/d923abfd44.webp`, `images/why-a-cake-needs-baking-powder/c454b9162f.webp`, `images/why-a-cake-needs-baking-powder/12cd4981db.webp`],
   },
   {
     id: `why-a-cut-apple-turns-brown`,
@@ -718,8 +718,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.N_nFTKGf_1RuVVK.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.K2wq14sX_MDGM.webp", "https://science.ocaho.com/_astro/history.CoG-UYn5_wOFxw.webp", "https://science.ocaho.com/_astro/slices.DkkmSrTR_2iN1sS.webp"],
+    hero: `images/why-a-cut-apple-turns-brown/6c5a95a362.webp`,
+    images: [`images/why-a-cut-apple-turns-brown/57e20d8988.webp`, `images/why-a-cut-apple-turns-brown/f7fdc13252.webp`, `images/why-a-cut-apple-turns-brown/712cdcf533.webp`],
   },
   {
     id: `why-a-desert-gets-cold-at-night`,
@@ -739,8 +739,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.UI2POuyR_ZoLKCn.webp`,
-    images: ["https://science.ocaho.com/_astro/night.CgLFV2OY_ZuXIgO.webp", "https://science.ocaho.com/_astro/wells.DsRG-B_v_Zghg9M.webp", "https://science.ocaho.com/_astro/frost.Jf981uxH_sKFiV.webp"],
+    hero: `images/why-a-desert-gets-cold-at-night/766feb67fa.webp`,
+    images: [`images/why-a-desert-gets-cold-at-night/5fecd156f3.webp`, `images/why-a-desert-gets-cold-at-night/0acf4a668c.webp`, `images/why-a-desert-gets-cold-at-night/a7a25b8be7.webp`],
   },
   {
     id: `why-does-ice-float`,
@@ -760,8 +760,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BY3oz4xC_Z1TOGTa.webp`,
-    images: ["https://science.ocaho.com/_astro/frost.BN7F4YqP_Z2e03zk.webp", "https://science.ocaho.com/_astro/waterline.DhSk7ndz_1mCvEL.webp", "https://science.ocaho.com/_astro/kepler.DxKoKvjK_ZnMggp.webp"],
+    hero: `images/why-does-ice-float/84ef50ff2c.webp`,
+    images: [`images/why-does-ice-float/e9714892e3.webp`, `images/why-does-ice-float/fc50a5ad7a.webp`, `images/why-does-ice-float/1ed45ad9ce.webp`],
   },
   {
     id: `why-doesnt-a-spinning-top-fall-over`,
@@ -781,8 +781,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CqHRb1Dj_i1gmp.webp`,
-    images: ["https://science.ocaho.com/_astro/wheel.Bf_-YA0b_26b44x.webp", "https://science.ocaho.com/_astro/froment.DgciFbJq_1GH57g.webp", "https://science.ocaho.com/_astro/pencil.Bmim-XdC_EsDtd.webp"],
+    hero: `images/why-doesnt-a-spinning-top-fall-over/026f621a38.webp`,
+    images: [`images/why-doesnt-a-spinning-top-fall-over/0e2bb7693b.webp`, `images/why-doesnt-a-spinning-top-fall-over/e95dca6d8c.webp`, `images/why-doesnt-a-spinning-top-fall-over/cceea6078d.webp`],
   },
   {
     id: `why-doesnt-your-stomach-digest-itself`,
@@ -802,8 +802,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.v0uPp1HU_2ovoOp.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.LiFbzzI__Z1CFrB5.webp", "https://science.ocaho.com/_astro/history.vE4H691r_1cdkcQ.webp", "https://science.ocaho.com/_astro/subject.BHtciuUB_Z2q9K4y.webp"],
+    hero: `images/why-doesnt-your-stomach-digest-itself/883ba6c2f4.webp`,
+    images: [`images/why-doesnt-your-stomach-digest-itself/17088c2c2f.webp`, `images/why-doesnt-your-stomach-digest-itself/e222285c23.webp`, `images/why-doesnt-your-stomach-digest-itself/498ed84094.webp`],
   },
   {
     id: `why-does-popcorn-pop`,
@@ -823,8 +823,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BWOoyAZ8_1dcYrv.webp`,
-    images: ["https://science.ocaho.com/_astro/kernels.Bndi2Jqp_Z24chwu.webp", "https://science.ocaho.com/_astro/pan.dFH--fgk_Z250LqS.webp", "https://science.ocaho.com/_astro/breeders.2a7ap0BX_Z22Y1YL.webp"],
+    hero: `images/why-does-popcorn-pop/1d302d2d27.webp`,
+    images: [`images/why-does-popcorn-pop/ca543e796c.webp`, `images/why-does-popcorn-pop/9a8407c0bc.webp`, `images/why-does-popcorn-pop/de93b9f86a.webp`],
   },
   {
     id: `why-do-sunglasses-turn-a-screen-black`,
@@ -844,8 +844,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DSYb3usL_Z2edc29.webp`,
-    images: ["https://science.ocaho.com/_astro/stack.Bns8nN3j_yhcci.webp", "https://science.ocaho.com/_astro/lehmann.Jr2tnPGx_qgwab.webp", "https://science.ocaho.com/_astro/tape.CsMDTRoa_Zs8U93.webp"],
+    hero: `images/why-do-sunglasses-turn-a-screen-black/4c894608c4.webp`,
+    images: [`images/why-do-sunglasses-turn-a-screen-black/c3479f1d3b.webp`, `images/why-do-sunglasses-turn-a-screen-black/bf0d9d6ee9.webp`, `images/why-do-sunglasses-turn-a-screen-black/f3d39af441.webp`],
   },
   {
     id: `why-fingers-wrinkle-in-the-bath`,
@@ -865,8 +865,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.bLqQtjP7_2jBuzJ.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.DBsc7AOI_2rDlPs.webp", "https://science.ocaho.com/_astro/history.CtiCXt4c_Z1BnbyL.webp", "https://science.ocaho.com/_astro/subject.BK7gu-Zc_Z1QFIB2.webp"],
+    hero: `images/why-fingers-wrinkle-in-the-bath/332a6ddf5a.webp`,
+    images: [`images/why-fingers-wrinkle-in-the-bath/9802ae72d1.webp`, `images/why-fingers-wrinkle-in-the-bath/411257864b.webp`, `images/why-fingers-wrinkle-in-the-bath/8281c9a058.webp`],
   },
   {
     id: `why-four-colors-are-enough-for-any-map`,
@@ -886,8 +886,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BuE_U649_Z1Yq9tX.webp`,
-    images: ["https://science.ocaho.com/_astro/pencils.BCjL8eF5_ZJhwLX.webp", "https://science.ocaho.com/_astro/illinois.C5FP_yNF_Z1WfKpJ.webp", "https://science.ocaho.com/_astro/squiggle.bTA2gjtq_Z1WhK4N.webp"],
+    hero: `images/why-four-colors-are-enough-for-any-map/3cb81ae06c.webp`,
+    images: [`images/why-four-colors-are-enough-for-any-map/b5f2bf2d6f.webp`, `images/why-four-colors-are-enough-for-any-map/58527018b5.webp`, `images/why-four-colors-are-enough-for-any-map/74c5f6ac6c.webp`],
   },
   {
     id: `why-glue-sticks`,
@@ -907,8 +907,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.n2ymw1Kj_Z103co6.webp`,
-    images: ["https://science.ocaho.com/_astro/wetting.CfMmv_Qo_Z2atWLb.webp", "https://science.ocaho.com/_astro/coover.kuEY71Qk_Z24kmyv.webp", "https://science.ocaho.com/_astro/weights.BoabYyk0_Zhxam1.webp"],
+    hero: `images/why-glue-sticks/e0b10ba940.webp`,
+    images: [`images/why-glue-sticks/43c751dc42.webp`, `images/why-glue-sticks/244e55f0fe.webp`, `images/why-glue-sticks/4ad9abc811.webp`],
   },
   {
     id: `why-headphones-tangle-in-your-pocket`,
@@ -928,8 +928,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DmAycAey_Z1bdz9v.webp`,
-    images: ["https://science.ocaho.com/_astro/pocket.CFJ-ya7a_1LJ7Bq.webp", "https://science.ocaho.com/_astro/tumbler.BmHX0swp_Z1Lz9nI.webp", "https://science.ocaho.com/_astro/box.DSsNCB_Y_2kqTw2.webp"],
+    hero: `images/why-headphones-tangle-in-your-pocket/504f225cb7.webp`,
+    images: [`images/why-headphones-tangle-in-your-pocket/e6be032260.webp`, `images/why-headphones-tangle-in-your-pocket/1af911c5e5.webp`, `images/why-headphones-tangle-in-your-pocket/d520516452.webp`],
   },
   {
     id: `why-helium-makes-your-voice-squeaky`,
@@ -949,8 +949,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BYHL5808_gDuLN.webp`,
-    images: ["https://science.ocaho.com/_astro/bottles.Ct2JFPxf_kINBb.webp", "https://science.ocaho.com/_astro/kempelen.BY1HXXhm_1CReVY.webp", "https://science.ocaho.com/_astro/windowsill.Blo_MKV3_Z1usL0U.webp"],
+    hero: `images/why-helium-makes-your-voice-squeaky/08578cb842.webp`,
+    images: [`images/why-helium-makes-your-voice-squeaky/45d90aa0e6.webp`, `images/why-helium-makes-your-voice-squeaky/39254901b9.webp`, `images/why-helium-makes-your-voice-squeaky/caad0429a2.webp`],
   },
   {
     id: `why-honeycomb-cells-are-hexagons`,
@@ -970,8 +970,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.D0S7Aw7p_Fr99m.webp`,
-    images: ["https://science.ocaho.com/_astro/building.UYaOYubL_MKfym.webp", "https://science.ocaho.com/_astro/darwin.CwZNfjHl_2mPmlO.webp", "https://science.ocaho.com/_astro/bubbles.P3vLzY10_Z1LARlx.webp"],
+    hero: `images/why-honeycomb-cells-are-hexagons/6354c1c220.webp`,
+    images: [`images/why-honeycomb-cells-are-hexagons/b73fa60e79.webp`, `images/why-honeycomb-cells-are-hexagons/567815f7d9.webp`, `images/why-honeycomb-cells-are-hexagons/f553d7c431.webp`],
   },
   {
     id: `why-ice-is-slippery`,
@@ -991,8 +991,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.ByJdob22_1OuElF.webp`,
-    images: ["https://science.ocaho.com/_astro/rink.CLpReSLh_TFkHN.webp", "https://science.ocaho.com/_astro/faraday.DhttLqm3_Z28cbjk.webp", "https://science.ocaho.com/_astro/slide.DdiNwdVG_1PNaqS.webp"],
+    hero: `images/why-ice-is-slippery/e99295dd26.webp`,
+    images: [`images/why-ice-is-slippery/c7bacd2050.webp`, `images/why-ice-is-slippery/c5ac6e2cff.webp`, `images/why-ice-is-slippery/01f35a370d.webp`],
   },
   {
     id: `why-is-the-sea-salty`,
@@ -1012,8 +1012,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CVBw6u4f_1va400.webp`,
-    images: ["https://science.ocaho.com/_astro/estuary.CuZMEtia_Z1QIpCK.webp", "https://science.ocaho.com/_astro/joly.BaXrrTnB_7MKiB.webp", "https://science.ocaho.com/_astro/core.YOUoZTfp_2cQuu2.webp"],
+    hero: `images/why-is-the-sea-salty/d5e5887631.webp`,
+    images: [`images/why-is-the-sea-salty/01f8c16bc1.webp`, `images/why-is-the-sea-salty/bf68501cef.webp`, `images/why-is-the-sea-salty/4fb341b13e.webp`],
   },
   {
     id: `why-leaves-turn-red`,
@@ -1033,8 +1033,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.C1PNdILU_ZDvzXP.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.C0iU0J-3_1LCJmg.webp", "https://science.ocaho.com/_astro/history.ZrpYfQRW_ZLGtq4.webp", "https://science.ocaho.com/_astro/subject.CPy2qJDF_Z2dqvtf.webp"],
+    hero: `images/why-leaves-turn-red/c3ced34083.webp`,
+    images: [`images/why-leaves-turn-red/827ddb1e84.webp`, `images/why-leaves-turn-red/6fdc2113e8.webp`, `images/why-leaves-turn-red/78cbb33efa.webp`],
   },
   {
     id: `why-lightbulbs-blow-at-the-switch`,
@@ -1054,8 +1054,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.COCWxNLD_Yudjf.webp`,
-    images: ["https://science.ocaho.com/_astro/coil.DFH0fmat_Z1aUm92.webp", "https://science.ocaho.com/_astro/workshop.BNk_EPLO_1JAnYN.webp", "https://science.ocaho.com/_astro/broken.Bnxlgh1O_XFwAX.webp"],
+    hero: `images/why-lightbulbs-blow-at-the-switch/71bda8bee6.webp`,
+    images: [`images/why-lightbulbs-blow-at-the-switch/fcc586b83d.webp`, `images/why-lightbulbs-blow-at-the-switch/8ca7eed50b.webp`, `images/why-lightbulbs-blow-at-the-switch/6f0f9ec123.webp`],
   },
   {
     id: `why-light-cannot-climb-out-of-a-black-hole`,
@@ -1075,8 +1075,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Ciq75Dmw_zBnrs.webp`,
-    images: ["https://science.ocaho.com/_astro/michell.DomENQZh_2nvKf.webp", "https://science.ocaho.com/_astro/flow.jEqAObLz_Z1M25er.webp", "https://science.ocaho.com/_astro/sink.BgZQLx7R_Z1DECNc.webp"],
+    hero: `images/why-light-cannot-climb-out-of-a-black-hole/5edf7b6d1a.webp`,
+    images: [`images/why-light-cannot-climb-out-of-a-black-hole/d680490351.webp`, `images/why-light-cannot-climb-out-of-a-black-hole/a685fb6818.webp`, `images/why-light-cannot-climb-out-of-a-black-hole/2ff98e5c08.webp`],
   },
   {
     id: `why-metal-feels-colder-than-wood`,
@@ -1096,8 +1096,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Fv-fCQJH_ZRIFxX.webp`,
-    images: ["https://science.ocaho.com/_astro/bench.C784bx7g_P32cj.webp", "https://science.ocaho.com/_astro/mirrors.C8sgjAC3_ZOVMWG.webp", "https://science.ocaho.com/_astro/icerace.CsZObGSx_Z10ABgY.webp"],
+    hero: `images/why-metal-feels-colder-than-wood/e0fb39a6dd.webp`,
+    images: [`images/why-metal-feels-colder-than-wood/4f98f509b0.webp`, `images/why-metal-feels-colder-than-wood/04ff5a2667.webp`, `images/why-metal-feels-colder-than-wood/99ab47e25a.webp`],
   },
   {
     id: `why-no-shuffled-deck-comes-up-twice`,
@@ -1117,8 +1117,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CnyxlI8Q_24NFBm.webp`,
-    images: ["https://science.ocaho.com/_astro/dealing.BHIFgvLH_2e6uOb.webp", "https://science.ocaho.com/_astro/vernon.6-K-fFP0_2qGk5n.webp", "https://science.ocaho.com/_astro/riffle.ffpq45Lb_ZLNElO.webp"],
+    hero: `images/why-no-shuffled-deck-comes-up-twice/85238f7405.webp`,
+    images: [`images/why-no-shuffled-deck-comes-up-twice/fdec228695.webp`, `images/why-no-shuffled-deck-comes-up-twice/9a1959097f.webp`, `images/why-no-shuffled-deck-comes-up-twice/17a9b8cf93.webp`],
   },
   {
     id: `why-onions-make-you-cry`,
@@ -1138,8 +1138,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.GCu2z2Rl_vt8wo.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.DTy05D4k_toEkQ.webp", "https://science.ocaho.com/_astro/history.REam8PWi_Z1sq69K.webp", "https://science.ocaho.com/_astro/subject.BsuRC-bw_Z1JAy0g.webp"],
+    hero: `images/why-onions-make-you-cry/de4b40d4fd.webp`,
+    images: [`images/why-onions-make-you-cry/9ca9756f96.webp`, `images/why-onions-make-you-cry/6ecee8b83a.webp`, `images/why-onions-make-you-cry/7a358789ad.webp`],
   },
   {
     id: `why-paper-wont-fold-past-seven`,
@@ -1159,8 +1159,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CpfHNsCg_2cTTeP.webp`,
-    images: ["https://science.ocaho.com/_astro/bend.D_XVRlRr_Z1LSV7z.webp", "https://science.ocaho.com/_astro/gallivan.DvEiZZl0_Z1tzOvD.webp", "https://science.ocaho.com/_astro/hallway.BedNyfDy_24s9F.webp"],
+    hero: `images/why-paper-wont-fold-past-seven/dc0c0e9d61.webp`,
+    images: [`images/why-paper-wont-fold-past-seven/0e96c0c778.webp`, `images/why-paper-wont-fold-past-seven/4d5d9d5929.webp`, `images/why-paper-wont-fold-past-seven/638bfc39ed.webp`],
   },
   {
     id: `why-rust-makes-iron-swell`,
@@ -1180,8 +1180,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CnpA56jS_Z1njo7B.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.CsTvL4kt_acxk.webp", "https://science.ocaho.com/_astro/history.LjuDgvSj_13CoCu.webp", "https://science.ocaho.com/_astro/subject.BXTXm9kv_18GmQb.webp"],
+    hero: `images/why-rust-makes-iron-swell/a996b69751.webp`,
+    images: [`images/why-rust-makes-iron-swell/52fd53d6df.webp`, `images/why-rust-makes-iron-swell/e0afab1dc7.webp`, `images/why-rust-makes-iron-swell/a81177a951.webp`],
   },
   {
     id: `why-sailors-old-wounds-opened`,
@@ -1201,8 +1201,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BDmzudRn_2gDGbH.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.DCqkzvZe_Z8lzoO.webp", "https://science.ocaho.com/_astro/history.B6x67XfN_Z1ziDeD.webp", "https://science.ocaho.com/_astro/subject.02TNu4z6_Z1viyUW.webp"],
+    hero: `images/why-sailors-old-wounds-opened/d88396228a.webp`,
+    images: [`images/why-sailors-old-wounds-opened/2385eda9a3.webp`, `images/why-sailors-old-wounds-opened/e9dccbf4b2.webp`, `images/why-sailors-old-wounds-opened/80c5ae0965.webp`],
   },
   {
     id: `why-salt-melts-ice`,
@@ -1222,8 +1222,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.3u1J561q_Z1E8FnE.webp`,
-    images: ["https://science.ocaho.com/_astro/step.CfuvSUON_Z1Gtyx9.webp", "https://science.ocaho.com/_astro/churn.CaLunv-__1jx6Mh.webp", "https://science.ocaho.com/_astro/bowls.BkdLoZet_Z1nnRwt.webp"],
+    hero: `images/why-salt-melts-ice/a961b75fee.webp`,
+    images: [`images/why-salt-melts-ice/773de34792.webp`, `images/why-salt-melts-ice/3c43253998.webp`, `images/why-salt-melts-ice/8aeb76e3c5.webp`],
   },
   {
     id: `why-snowflakes-have-six-sides`,
@@ -1243,8 +1243,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.e3cSajgA_2duqta.webp`,
-    images: ["https://science.ocaho.com/_astro/growing.DUejSbFB_ZqFvno.webp", "https://science.ocaho.com/_astro/nakaya.DFeb67Cl_1MXboq.webp", "https://science.ocaho.com/_astro/frost.CcedSWQd_Z1gSo3D.webp"],
+    hero: `images/why-snowflakes-have-six-sides/b40356ed70.webp`,
+    images: [`images/why-snowflakes-have-six-sides/46aa63ceed.webp`, `images/why-snowflakes-have-six-sides/dba3ed5696.webp`, `images/why-snowflakes-have-six-sides/97c791a04f.webp`],
   },
   {
     id: `why-soap-gets-grease-off`,
@@ -1264,8 +1264,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DgWV1Uh5_Z1iP6XB.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.COXZnljw_Z2k1Orz.webp", "https://science.ocaho.com/_astro/history.D7qXoCqc_Z3kpSl.webp", "https://science.ocaho.com/_astro/subject.D9SkE0Ro_2oJMvO.webp"],
+    hero: `images/why-soap-gets-grease-off/12f2ceac19.webp`,
+    images: [`images/why-soap-gets-grease-off/56c6228b05.webp`, `images/why-soap-gets-grease-off/d635cb374d.webp`, `images/why-soap-gets-grease-off/1b5aad16bb.webp`],
   },
   {
     id: `why-spinning-makes-you-dizzy`,
@@ -1285,8 +1285,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CDbvfIVt_1R70qK.webp`,
-    images: ["https://science.ocaho.com/_astro/playground.D9ScOZPN_Z2nQY0V.webp", "https://science.ocaho.com/_astro/barany.B0kjdlDe_TY7nD.webp", "https://science.ocaho.com/_astro/chair.DHQZxRX4_ZFybU7.webp"],
+    hero: `images/why-spinning-makes-you-dizzy/262e54108b.webp`,
+    images: [`images/why-spinning-makes-you-dizzy/61d6ec4980.webp`, `images/why-spinning-makes-you-dizzy/56ad80d199.webp`, `images/why-spinning-makes-you-dizzy/302479174c.webp`],
   },
   {
     id: `why-the-back-of-the-fridge-is-warm`,
@@ -1306,8 +1306,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.DFBii16V_2kWmcE.webp`,
-    images: ["https://science.ocaho.com/_astro/cutaway.D0kBlz5p_2gH121.webp", "https://science.ocaho.com/_astro/coils.CiI34mT6_1Pk4TD.webp", "https://science.ocaho.com/_astro/gorrie.q2e9l99n_1O4yHW.webp"],
+    hero: `images/why-the-back-of-the-fridge-is-warm/379762f6bf.webp`,
+    images: [`images/why-the-back-of-the-fridge-is-warm/914e7ee7aa.webp`, `images/why-the-back-of-the-fridge-is-warm/b5bc18ce37.webp`, `images/why-the-back-of-the-fridge-is-warm/231746ad08.webp`],
   },
   {
     id: `why-the-earliest-sunset-is-not-the-shortest-day`,
@@ -1327,8 +1327,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.C60crdpL_1mfrlR.webp`,
-    images: ["https://science.ocaho.com/_astro/dusk.BV8HmJNS_ZfISkv.webp", "https://science.ocaho.com/_astro/greenwich.BS81m-zS_Z1DVHG2.webp", "https://science.ocaho.com/_astro/table.5MKHNKSm_1RC2xs.webp"],
+    hero: `images/why-the-earliest-sunset-is-not-the-shortest-day/648460bb6d.webp`,
+    images: [`images/why-the-earliest-sunset-is-not-the-shortest-day/5961cb62ab.webp`, `images/why-the-earliest-sunset-is-not-the-shortest-day/53ee1d0df3.webp`, `images/why-the-earliest-sunset-is-not-the-shortest-day/900320e9ec.webp`],
   },
   {
     id: `why-the-moon-looks-bigger-near-the-horizon`,
@@ -1348,8 +1348,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Dd4AWldr_1Q9hB3.webp`,
-    images: ["https://science.ocaho.com/_astro/moonrise.Cs57atIE_zJls5.webp", "https://science.ocaho.com/_astro/cairo.DXoAYbs6_Z1iGvWf.webp", "https://science.ocaho.com/_astro/pea.BfTwFuJu_Z1yFVgf.webp"],
+    hero: `images/why-the-moon-looks-bigger-near-the-horizon/8420c56200.webp`,
+    images: [`images/why-the-moon-looks-bigger-near-the-horizon/7cab862ed4.webp`, `images/why-the-moon-looks-bigger-near-the-horizon/423bf20aca.webp`, `images/why-the-moon-looks-bigger-near-the-horizon/973f1572f7.webp`],
   },
   {
     id: `why-the-sky-is-blue-and-sunsets-red`,
@@ -1369,8 +1369,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.tjClqqaa_QVWE9.webp`,
-    images: ["https://science.ocaho.com/_astro/beam.SpyfwrG1_Z17fynL.webp", "https://science.ocaho.com/_astro/saussure.DGQ6Vx_M_Z18AMEr.webp", "https://science.ocaho.com/_astro/sunset.D58-qY2R_RQCkW.webp"],
+    hero: `images/why-the-sky-is-blue-and-sunsets-red/8b17ef4008.webp`,
+    images: [`images/why-the-sky-is-blue-and-sunsets-red/dddcd39d75.webp`, `images/why-the-sky-is-blue-and-sunsets-red/90132b401d.webp`, `images/why-the-sky-is-blue-and-sunsets-red/2194b9c48b.webp`],
   },
   {
     id: `why-thunder-rumbles`,
@@ -1390,8 +1390,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BF6oD8q__ZxIfea.webp`,
-    images: ["https://science.ocaho.com/_astro/bolt.DG3REHZ__2dzJTe.webp", "https://science.ocaho.com/_astro/camera.C72no4Jj_1y7HwI.webp", "https://science.ocaho.com/_astro/window.BDme06C7_Z2t69x0.webp"],
+    hero: `images/why-thunder-rumbles/e3939bc05b.webp`,
+    images: [`images/why-thunder-rumbles/2c20312a5c.webp`, `images/why-thunder-rumbles/dcd7e0fa5c.webp`, `images/why-thunder-rumbles/720a582dd8.webp`],
   },
   {
     id: `why-toast-lands-butter-side-down`,
@@ -1411,8 +1411,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.C1VWsDoW_ZUtCjn.webp`,
-    images: ["https://science.ocaho.com/_astro/edge.BH8_KX5D_Z1FcwmP.webp", "https://science.ocaho.com/_astro/lecture.CQo3lZFJ_ZMnzwD.webp", "https://science.ocaho.com/_astro/floor.BId-dsvZ_12CgbC.webp"],
+    hero: `images/why-toast-lands-butter-side-down/fc5f26111f.webp`,
+    images: [`images/why-toast-lands-butter-side-down/6304e5f0fd.webp`, `images/why-toast-lands-butter-side-down/1c7e674c4e.webp`, `images/why-toast-lands-butter-side-down/1b37e7a70a.webp`],
   },
   {
     id: `why-toast-tastes-different-from-bread`,
@@ -1432,8 +1432,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.C1llMgV1_236TzT.webp`,
-    images: ["https://science.ocaho.com/_astro/crust.Wl4KjYEj_15RpTp.webp", "https://science.ocaho.com/_astro/nancy.DJAjOulb_Z8r6qG.webp", "https://science.ocaho.com/_astro/quarters.D_JTHK4V_1DSFAT.webp"],
+    hero: `images/why-toast-tastes-different-from-bread/e7570e82a1.webp`,
+    images: [`images/why-toast-tastes-different-from-bread/8f5c09d0a1.webp`, `images/why-toast-tastes-different-from-bread/d8f1cc294d.webp`, `images/why-toast-tastes-different-from-bread/74ebd87ba3.webp`],
   },
   {
     id: `why-two-high-tides-a-day`,
@@ -1453,8 +1453,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BtsQLJtQ_1uUYWL.webp`,
-    images: ["https://science.ocaho.com/_astro/coast.DMW83VWG_Lv54T.webp", "https://science.ocaho.com/_astro/barge.BWKq6CQm_Z1I3zC1.webp", "https://science.ocaho.com/_astro/tray.-LsdbvKU_4awKd.webp"],
+    hero: `images/why-two-high-tides-a-day/66e3e60a71.webp`,
+    images: [`images/why-two-high-tides-a-day/1ab84d5274.webp`, `images/why-two-high-tides-a-day/02e1d3359e.webp`, `images/why-two-high-tides-a-day/08d2109922.webp`],
   },
   {
     id: `why-two-people-in-your-class-share-a-birthday`,
@@ -1474,8 +1474,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BnaapfxE_1Pa84u.webp`,
-    images: ["https://science.ocaho.com/_astro/classroom.Dbmq5JY0_2vYixi.webp", "https://science.ocaho.com/_astro/manchester.8BBR5TJz_Z1qkUur.webp", "https://science.ocaho.com/_astro/dice.qAYLog_o_7UzH8.webp"],
+    hero: `images/why-two-people-in-your-class-share-a-birthday/c5cf7851f6.webp`,
+    images: [`images/why-two-people-in-your-class-share-a-birthday/b21b33772d.webp`, `images/why-two-people-in-your-class-share-a-birthday/04d52a3a20.webp`, `images/why-two-people-in-your-class-share-a-birthday/0930c1ce86.webp`],
   },
   {
     id: `why-venus-is-hotter-than-mercury`,
@@ -1495,8 +1495,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CGMc1UZf_251sgh.webp`,
-    images: ["https://science.ocaho.com/_astro/surface.cL0qXfXa_Z9di6N.webp", "https://science.ocaho.com/_astro/plates.DxWhhZsO_Z19gtR9.webp", "https://science.ocaho.com/_astro/jars.q5Fodxk4_YT9XU.webp"],
+    hero: `images/why-venus-is-hotter-than-mercury/7b9c044621.webp`,
+    images: [`images/why-venus-is-hotter-than-mercury/6dedddb5b3.webp`, `images/why-venus-is-hotter-than-mercury/346a37f3eb.webp`, `images/why-venus-is-hotter-than-mercury/a2092f73ae.webp`],
   },
   {
     id: `why-we-cannot-feel-the-earth-spinning`,
@@ -1516,8 +1516,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.By6VcACK_CxyaL.webp`,
-    images: ["https://science.ocaho.com/_astro/ship.CjbjZGFO_Z1QMzrR.webp", "https://science.ocaho.com/_astro/pendulum.CjtiWuSK_WsT0.webp", "https://science.ocaho.com/_astro/coin.D_uVJKEs_1p3OCG.webp"],
+    hero: `images/why-we-cannot-feel-the-earth-spinning/0db63d6a82.webp`,
+    images: [`images/why-we-cannot-feel-the-earth-spinning/114d35bdee.webp`, `images/why-we-cannot-feel-the-earth-spinning/c25a11555b.webp`, `images/why-we-cannot-feel-the-earth-spinning/c561aafcff.webp`],
   },
   {
     id: `why-we-only-see-one-side-of-the-moon`,
@@ -1537,8 +1537,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BTIQClmr_ZvG6q4.webp`,
-    images: ["https://science.ocaho.com/_astro/young.BeYq6BvD_1giGIL.webp", "https://science.ocaho.com/_astro/luna.BY8lsjeZ_1MIQxc.webp", "https://science.ocaho.com/_astro/chair.C6KgOdUu_kc2gw.webp"],
+    hero: `images/why-we-only-see-one-side-of-the-moon/af28559308.webp`,
+    images: [`images/why-we-only-see-one-side-of-the-moon/89f4609290.webp`, `images/why-we-only-see-one-side-of-the-moon/433f84387d.webp`, `images/why-we-only-see-one-side-of-the-moon/b261b3e233.webp`],
   },
   {
     id: `why-wont-a-wheel-turn-forever`,
@@ -1558,8 +1558,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Ctv4U2IY_Z2dCFEP.webp`,
-    images: ["https://science.ocaho.com/_astro/hammers.BAAdFJeq_Z1RMYtd.webp", "https://science.ocaho.com/_astro/sealed.BAVXDOo-_1kybTq.webp", "https://science.ocaho.com/_astro/disc.dFLLNnFQ_ZJNliK.webp"],
+    hero: `images/why-wont-a-wheel-turn-forever/7dcde2db9f.webp`,
+    images: [`images/why-wont-a-wheel-turn-forever/5d947e2924.webp`, `images/why-wont-a-wheel-turn-forever/12084b8dad.webp`, `images/why-wont-a-wheel-turn-forever/04332aa09d.webp`],
   },
   {
     id: `why-you-cannot-breathe-and-swallow-at-once`,
@@ -1579,8 +1579,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.ja9-Fv_L_Z2pxMsV.webp`,
-    images: ["https://science.ocaho.com/_astro/crossroads.DLhH83nJ_32ei8.webp", "https://science.ocaho.com/_astro/negus.BlSJ3P4w_ZbSrfz.webp", "https://science.ocaho.com/_astro/glass.DhnbIP1H_Z1Iw85f.webp"],
+    hero: `images/why-you-cannot-breathe-and-swallow-at-once/9c33010b81.webp`,
+    images: [`images/why-you-cannot-breathe-and-swallow-at-once/6ffc92e6cf.webp`, `images/why-you-cannot-breathe-and-swallow-at-once/893939a4ed.webp`, `images/why-you-cannot-breathe-and-swallow-at-once/8d9ac51b91.webp`],
   },
   {
     id: `why-you-cannot-comb-a-hairy-ball`,
@@ -1600,8 +1600,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.yOr96xrq_ZK3Lep.webp`,
-    images: ["https://science.ocaho.com/_astro/bagel.Dt_VS06F_vzAOE.webp", "https://science.ocaho.com/_astro/brouwer.3TWmI42y_IWghr.webp", "https://science.ocaho.com/_astro/comb.D0TlJmap_Z4Vfxn.webp"],
+    hero: `images/why-you-cannot-comb-a-hairy-ball/a2f714c2c6.webp`,
+    images: [`images/why-you-cannot-comb-a-hairy-ball/5ab66b3826.webp`, `images/why-you-cannot-comb-a-hairy-ball/5a17cae6b5.webp`, `images/why-you-cannot-comb-a-hairy-ball/2335203a19.webp`],
   },
   {
     id: `why-you-cannot-remember-being-a-baby`,
@@ -1621,8 +1621,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CG_v7M4v_Z2qrgNg.webp`,
-    images: ["https://science.ocaho.com/_astro/mobile.B-Uta5vh_2gE7o2.webp", "https://science.ocaho.com/_astro/interview.DxGX1Hrg_Z1ltQPh.webp", "https://science.ocaho.com/_astro/album.BVjBhmHa_1k9R65.webp"],
+    hero: `images/why-you-cannot-remember-being-a-baby/809444ea5e.webp`,
+    images: [`images/why-you-cannot-remember-being-a-baby/13a2477b3b.webp`, `images/why-you-cannot-remember-being-a-baby/6c07efc796.webp`, `images/why-you-cannot-remember-being-a-baby/4d10d9f78f.webp`],
   },
   {
     id: `why-you-cannot-tickle-yourself`,
@@ -1642,8 +1642,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BrlNKfA5_2ghpTf.webp`,
-    images: ["https://science.ocaho.com/_astro/parlor.Bs34QYwF_Z17G2Ft.webp", "https://science.ocaho.com/_astro/robot.BzSodTGW_Z13vTgL.webp", "https://science.ocaho.com/_astro/scale.Dzj8THab_Z2qWX9A.webp"],
+    hero: `images/why-you-cannot-tickle-yourself/028d947538.webp`,
+    images: [`images/why-you-cannot-tickle-yourself/3e113ed19a.webp`, `images/why-you-cannot-tickle-yourself/300a921e58.webp`, `images/why-you-cannot-tickle-yourself/6ef810dda3.webp`],
   },
   {
     id: `why-you-cannot-un-fry-an-egg`,
@@ -1663,8 +1663,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.C3rHq_zl_Z2iJLSF.webp`,
-    images: ["https://science.ocaho.com/_astro/pan.XliY00dA_Hbnkg.webp", "https://science.ocaho.com/_astro/lab.DU84WFhE_ZoWtcM.webp", "https://science.ocaho.com/_astro/jars.CnOdqXL6_ZfY3Pj.webp"],
+    hero: `images/why-you-cannot-un-fry-an-egg/c98976c361.webp`,
+    images: [`images/why-you-cannot-un-fry-an-egg/0c904d6a00.webp`, `images/why-you-cannot-un-fry-an-egg/57e525c0e5.webp`, `images/why-you-cannot-un-fry-an-egg/2ceeb5ccad.webp`],
   },
   {
     id: `why-you-only-catch-chickenpox-once`,
@@ -1684,8 +1684,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.CcZqRu5R_20MVPy.webp`,
-    images: ["https://science.ocaho.com/_astro/mechanism.CFusrUFq_ZUxOrn.webp", "https://science.ocaho.com/_astro/history.u3SXzGkD_ZxFjDM.webp", "https://science.ocaho.com/_astro/subject.BPwq0jqM_IGnh5.webp"],
+    hero: `images/why-you-only-catch-chickenpox-once/d896788aab.webp`,
+    images: [`images/why-you-only-catch-chickenpox-once/48838d032f.webp`, `images/why-you-only-catch-chickenpox-once/2a6ab8f73c.webp`, `images/why-you-only-catch-chickenpox-once/52b311a08b.webp`],
   },
   {
     id: `why-your-ears-pop-on-a-plane`,
@@ -1705,8 +1705,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.BwuDvL81_1xY69j.webp`,
-    images: ["https://science.ocaho.com/_astro/descent.BPbXvLUx_1DITyd.webp", "https://science.ocaho.com/_astro/plates.B7SUC-ZH_Z24eaoH.webp", "https://science.ocaho.com/_astro/model.BcYpIDcb_1jXSL.webp"],
+    hero: `images/why-your-ears-pop-on-a-plane/6ef38fc549.webp`,
+    images: [`images/why-your-ears-pop-on-a-plane/56a2f1eb46.webp`, `images/why-your-ears-pop-on-a-plane/99ac4f24e5.webp`, `images/why-your-ears-pop-on-a-plane/a7e46438a0.webp`],
   },
   {
     id: `why-your-knuckles-crack`,
@@ -1726,8 +1726,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.t879ajAQ_Z2galW9.webp`,
-    images: ["https://science.ocaho.com/_astro/pull.CiRA380p_Z1pFgPy.webp", "https://science.ocaho.com/_astro/unger.BVyPClBi_Z13Yuts.webp", "https://science.ocaho.com/_astro/timer.D405bZza_18e8MT.webp"],
+    hero: `images/why-your-knuckles-crack/7dbef8e040.webp`,
+    images: [`images/why-your-knuckles-crack/9d953dd441.webp`, `images/why-your-knuckles-crack/a6b8b60c3b.webp`, `images/why-your-knuckles-crack/dcdc6c1c51.webp`],
   },
   {
     id: `why-your-phone-dies-in-the-cold`,
@@ -1747,8 +1747,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.sBfhCO_I_ZdgwPE.webp`,
-    images: ["https://science.ocaho.com/_astro/outside.BCrZWoQg_1Kb2wz.webp", "https://science.ocaho.com/_astro/burnt.CIr4Rf2T_21nBWb.webp", "https://science.ocaho.com/_astro/fridge.f61hVzKN_1nmgc2.webp"],
+    hero: `images/why-your-phone-dies-in-the-cold/6c9e40cae4.webp`,
+    images: [`images/why-your-phone-dies-in-the-cold/97e736db02.webp`, `images/why-your-phone-dies-in-the-cold/ed42fdcc45.webp`, `images/why-your-phone-dies-in-the-cold/cc02774815.webp`],
   },
   {
     id: `why-your-voice-sounds-wrong-recorded`,
@@ -1768,8 +1768,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.Cw14LZZT_GgK9L.webp`,
-    images: ["https://science.ocaho.com/_astro/hum.CpJv2o2b_Z1HWdMS.webp", "https://science.ocaho.com/_astro/rinne.DoOFZ61v_14ytEA.webp", "https://science.ocaho.com/_astro/hanger.CYoUC9RR_Z1acbaa.webp"],
+    hero: `images/why-your-voice-sounds-wrong-recorded/22c978b5ef.webp`,
+    images: [`images/why-your-voice-sounds-wrong-recorded/9b4c7b1bd1.webp`, `images/why-your-voice-sounds-wrong-recorded/d4a8bd7ccd.webp`, `images/why-your-voice-sounds-wrong-recorded/f3fc5965e2.webp`],
   },
   {
     id: `why-you-suddenly-see-something-everywhere`,
@@ -1789,8 +1789,8 @@ const articles = [
       en: `<p>Coming soon.</p>`,
       zh: `<p>中文翻译计划中。</p>`
     },
-    hero: `https://science.ocaho.com/_astro/hero.sNT5k3Sn_Z11hev0.webp`,
-    images: ["https://science.ocaho.com/_astro/headphones.DmZBKN4I_Z2rsIoS.webp", "https://science.ocaho.com/_astro/street.5RVfkeFV_2pMUig.webp", "https://science.ocaho.com/_astro/tally.DYf5wWPy_Z11uEyO.webp"],
+    hero: `images/why-you-suddenly-see-something-everywhere/8008e5c54a.webp`,
+    images: [`images/why-you-suddenly-see-something-everywhere/df153de230.webp`, `images/why-you-suddenly-see-something-everywhere/bb488188b3.webp`, `images/why-you-suddenly-see-something-everywhere/d68df3500a.webp`],
   }
 ];
 
