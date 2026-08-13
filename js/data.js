@@ -414,7 +414,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Cpr Chest Compressions?`,
-      zh: `（翻译中）Cpr Chest Compressions？`
+      zh: `按压胸口为什么能救人？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -435,7 +435,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Hear Around a Corner?`,
-      zh: `（翻译中）Hear Around a Corner？`
+      zh: `声音为什么能绕过角落？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -456,7 +456,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How a Chip Adds Without Counting?`,
-      zh: `（翻译中）How a Chip Adds Without Counting？`
+      zh: `芯片为什么不用「数」就能加法？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -477,7 +477,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How a Doctor Found an Invisible Killer?`,
-      zh: `（翻译中）How a Doctor Found an Invisible Killer？`
+      zh: `一位医生是怎么发现一个看不见的凶手的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -498,7 +498,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How a Touchscreen Knows Your Finger?`,
-      zh: `（翻译中）How a Touchscreen Knows Your Finger？`
+      zh: `触屏为什么知道你碰了哪里？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -519,7 +519,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How a Young Sunflower Follows the Sun?`,
-      zh: `（翻译中）How a Young Sunflower Follows the Sun？`
+      zh: `向日葵为什么小时候会跟着太阳转？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -540,7 +540,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How Does a Tree Lift Water?`,
-      zh: `（翻译中）How Does a Tree Lift Water？`
+      zh: `树为什么能把水从地下举到天上？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -561,7 +561,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How Sunscreen Stops Sunburn?`,
-      zh: `（翻译中）How Sunscreen Stops Sunburn？`
+      zh: `防晒霜为什么能挡住晒伤？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -582,7 +582,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How We Know What Stars are Made of?`,
-      zh: `（翻译中）How We Know What Stars are Made of？`
+      zh: `我们怎么知道星星是由什么做的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -603,7 +603,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `How Your Phone Knows Where It is?`,
-      zh: `（翻译中）How Your Phone Knows Where It is？`
+      zh: `手机为什么知道自己在哪？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -624,7 +624,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Noise Canceling Headphones?`,
-      zh: `（翻译中）Noise Canceling Headphones？`
+      zh: `降噪耳机是怎么让世界变安静的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -645,7 +645,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why a Bicycle Stays Up?`,
-      zh: `（翻译中）Why a Bicycle Stays Up？`
+      zh: `自行车为什么不倒？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -666,7 +666,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why a Bruise Turns Green Then Yellow?`,
-      zh: `（翻译中）Why a Bruise Turns Green Then Yellow？`
+      zh: `淤青为什么先变绿再变黄？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -687,7 +687,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why a Cake Needs Baking Powder?`,
-      zh: `（翻译中）Why a Cake Needs Baking Powder？`
+      zh: `蛋糕为什么需要泡打粉？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -708,7 +708,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why a Cut Apple Turns Brown?`,
-      zh: `（翻译中）Why a Cut Apple Turns Brown？`
+      zh: `切开的苹果为什么会变褐？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -729,7 +729,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why a Desert Gets Cold at Night?`,
-      zh: `（翻译中）Why a Desert Gets Cold at Night？`
+      zh: `沙漠为什么夜晚会变得很冷？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -750,7 +750,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Does Ice Float?`,
-      zh: `（翻译中）Why Does Ice Float？`
+      zh: `冰为什么浮在水面上？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -771,7 +771,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Doesnt a Spinning Top Fall Over?`,
-      zh: `（翻译中）Why Doesnt a Spinning Top Fall Over？`
+      zh: `旋转的陀螺为什么不会倒？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -792,7 +792,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Doesnt Your Stomach Digest Itself?`,
-      zh: `（翻译中）Why Doesnt Your Stomach Digest Itself？`
+      zh: `胃为什么不会消化自己？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -813,7 +813,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Does Popcorn Pop?`,
-      zh: `（翻译中）Why Does Popcorn Pop？`
+      zh: `玉米粒为什么会爆开？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -831,10 +831,10 @@ const articles = [
     category: `physics`,
     date: `2026-08-08`,
     readTime: { en: `7`, zh: `7` },
-    tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
+    tags: { en: ["Physics", "Everyday", "Light"], zh: ["\u7269\u7406", "\u65e5\u5e38", "\u5149"] },
     title: {
       en: `Why Do Sunglasses Turn a Screen Black?`,
-      zh: `（翻译中）Why Do Sunglasses Turn a Screen Black？`
+      zh: `为什么戴上太阳镜屏幕就变黑了？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -852,10 +852,10 @@ const articles = [
     category: `biology`,
     date: `2026-08-08`,
     readTime: { en: `7`, zh: `7` },
-    tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
+    tags: { en: ["Biology", "Everyday", "Human Body"], zh: ["\u751f\u7269", "\u65e5\u5e38", "\u4eba\u4f53"] },
     title: {
       en: `Why Fingers Wrinkle in the Bath?`,
-      zh: `（翻译中）Why Fingers Wrinkle in the Bath？`
+      zh: `手指为什么在洗澡后会起皱？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -876,7 +876,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Four Colors are Enough For Any Map?`,
-      zh: `（翻译中）Why Four Colors are Enough For Any Map？`
+      zh: `为什么四种颜色就够给任何地图上色？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -897,7 +897,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Glue Sticks?`,
-      zh: `（翻译中）Why Glue Sticks？`
+      zh: `胶水为什么能粘住东西？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -918,7 +918,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Headphones Tangle in Your Pocket?`,
-      zh: `（翻译中）Why Headphones Tangle in Your Pocket？`
+      zh: `耳机为什么在口袋里会打结？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -939,7 +939,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Helium Makes Your Voice Squeaky?`,
-      zh: `（翻译中）Why Helium Makes Your Voice Squeaky？`
+      zh: `氦气为什么能让你的声音变尖？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -960,7 +960,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Honeycomb Cells are Hexagons?`,
-      zh: `（翻译中）Why Honeycomb Cells are Hexagons？`
+      zh: `蜂巢为什么是六边形的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -981,7 +981,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Ice is Slippery?`,
-      zh: `（翻译中）Why Ice is Slippery？`
+      zh: `冰为什么是滑的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1002,7 +1002,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why is the Sea Salty?`,
-      zh: `（翻译中）Why is the Sea Salty？`
+      zh: `海水为什么是咸的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1023,7 +1023,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Leaves Turn Red?`,
-      zh: `（翻译中）Why Leaves Turn Red？`
+      zh: `树叶为什么在秋天变红？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1041,10 +1041,10 @@ const articles = [
     category: `history`,
     date: `2026-08-07`,
     readTime: { en: `7`, zh: `7` },
-    tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
+    tags: { en: ["Physics", "Everyday", "Electricity"], zh: ["\u7269\u7406", "\u65e5\u5e38", "\u7535"] },
     title: {
       en: `Why Lightbulbs Blow at the Switch?`,
-      zh: `（翻译中）Why Lightbulbs Blow at the Switch？`
+      zh: `为什么灯泡总是在开灯瞬间烧断？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1062,10 +1062,10 @@ const articles = [
     category: `history`,
     date: `2026-08-07`,
     readTime: { en: `7`, zh: `7` },
-    tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
+    tags: { en: ["Astronomy", "Physics", "Space"], zh: ["\u5929\u6587", "\u7269\u7406", "\u592a\u7a7a"] },
     title: {
       en: `Why Light Cannot Climb Out of a Black Hole?`,
-      zh: `（翻译中）Why Light Cannot Climb Out of a Black Hole？`
+      zh: `为什么光没法从黑洞里逃出来？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1086,7 +1086,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Metal Feels Colder Than Wood?`,
-      zh: `（翻译中）Why Metal Feels Colder Than Wood？`
+      zh: `金属为什么摸起来比木头冷？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1107,7 +1107,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why No Shuffled Deck Comes Up Twice?`,
-      zh: `（翻译中）Why No Shuffled Deck Comes Up Twice？`
+      zh: `为什么你永远不会遇到两次同样的洗牌结果？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1128,7 +1128,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Onions Make You Cry?`,
-      zh: `（翻译中）Why Onions Make You Cry？`
+      zh: `洋葱为什么会让你哭？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1149,7 +1149,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Paper Wont Fold Past Seven?`,
-      zh: `（翻译中）Why Paper Wont Fold Past Seven？`
+      zh: `为什么纸不能折七次以上？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1170,7 +1170,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Rust Makes Iron Swell?`,
-      zh: `（翻译中）Why Rust Makes Iron Swell？`
+      zh: `铁锈为什么会让铁膨胀？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1191,7 +1191,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Sailors Old Wounds Opened?`,
-      zh: `（翻译中）Why Sailors Old Wounds Opened？`
+      zh: `为什么水手们旧伤总是复发？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1212,7 +1212,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Salt Melts Ice?`,
-      zh: `（翻译中）Why Salt Melts Ice？`
+      zh: `盐为什么能化冰？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1233,7 +1233,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Snowflakes Have Six Sides?`,
-      zh: `（翻译中）Why Snowflakes Have Six Sides？`
+      zh: `雪花为什么有六个角？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1254,7 +1254,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Soap Gets Grease Off?`,
-      zh: `（翻译中）Why Soap Gets Grease Off？`
+      zh: `肥皂为什么能洗掉油渍？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1275,7 +1275,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Spinning Makes You Dizzy?`,
-      zh: `（翻译中）Why Spinning Makes You Dizzy？`
+      zh: `转圈为什么让人头晕？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1296,7 +1296,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why the Back of the Fridge is Warm?`,
-      zh: `（翻译中）Why the Back of the Fridge is Warm？`
+      zh: `冰箱背面为什么是热的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1317,7 +1317,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why the Earliest Sunset is not the Shortest Day?`,
-      zh: `（翻译中）Why the Earliest Sunset is not the Shortest Day？`
+      zh: `最早的天黑为什么不是在最短的白天？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1338,7 +1338,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why the Moon Looks Bigger Near the Horizon?`,
-      zh: `（翻译中）Why the Moon Looks Bigger Near the Horizon？`
+      zh: `月亮为什么在地平线上看起来更大？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1359,7 +1359,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why the Sky is Blue and Sunsets Red?`,
-      zh: `（翻译中）Why the Sky is Blue and Sunsets Red？`
+      zh: `天为什么是蓝的，落日却是红的？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1380,7 +1380,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Thunder Rumbles?`,
-      zh: `（翻译中）Why Thunder Rumbles？`
+      zh: `打雷为什么轰隆作响？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1401,7 +1401,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Toast Lands Butter Side Down?`,
-      zh: `（翻译中）Why Toast Lands Butter Side Down？`
+      zh: `吐司为什么总是涂黄油那面落地？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1422,7 +1422,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Toast Tastes Different From Bread?`,
-      zh: `（翻译中）Why Toast Tastes Different From Bread？`
+      zh: `吐司为什么和面包味道不同？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1443,7 +1443,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Two High Tides a Day?`,
-      zh: `（翻译中）Why Two High Tides a Day？`
+      zh: `为什么一天有两次涨潮？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1464,7 +1464,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Two People in Your Class Share a Birthday?`,
-      zh: `（翻译中）Why Two People in Your Class Share a Birthday？`
+      zh: `为什么班里总有人生日和你同一天？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1485,7 +1485,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Venus is Hotter Than Mercury?`,
-      zh: `（翻译中）Why Venus is Hotter Than Mercury？`
+      zh: `金星为什么比水星还热？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1506,7 +1506,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why We Cannot Feel the Earth Spinning?`,
-      zh: `（翻译中）Why We Cannot Feel the Earth Spinning？`
+      zh: `为什么我们感觉不到地球在转？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1527,7 +1527,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why We Only See One Side of the Moon?`,
-      zh: `（翻译中）Why We Only See One Side of the Moon？`
+      zh: `为什么我们只能看到月亮的一面？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1548,7 +1548,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Wont a Wheel Turn Forever?`,
-      zh: `（翻译中）Why Wont a Wheel Turn Forever？`
+      zh: `轮子为什么不能永远转下去？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1569,7 +1569,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Cannot Breathe and Swallow at Once?`,
-      zh: `（翻译中）Why You Cannot Breathe and Swallow at Once？`
+      zh: `为什么不能同时呼吸和吞咽？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1590,7 +1590,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Cannot Comb a Hairy Ball?`,
-      zh: `（翻译中）Why You Cannot Comb a Hairy Ball？`
+      zh: `为什么你没法梳理一个毛球？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1611,7 +1611,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Cannot Remember Being a Baby?`,
-      zh: `（翻译中）Why You Cannot Remember Being a Baby？`
+      zh: `为什么你记不得婴儿时的事？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1632,7 +1632,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Cannot Tickle Yourself?`,
-      zh: `（翻译中）Why You Cannot Tickle Yourself？`
+      zh: `为什么你没法挠自己痒？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1653,7 +1653,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Cannot Un Fry an Egg?`,
-      zh: `（翻译中）Why You Cannot Un Fry an Egg？`
+      zh: `为什么煎熟的鸡蛋没法变回生蛋？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1674,7 +1674,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Only Catch Chickenpox Once?`,
-      zh: `（翻译中）Why You Only Catch Chickenpox Once？`
+      zh: `为什么水痘只会得一次？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1695,7 +1695,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Your Ears Pop on a Plane?`,
-      zh: `（翻译中）Why Your Ears Pop on a Plane？`
+      zh: `为什么飞机上耳朵会砰砰响？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1716,7 +1716,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Your Knuckles Crack?`,
-      zh: `（翻译中）Why Your Knuckles Crack？`
+      zh: `为什么手指关节会咔咔响？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1737,7 +1737,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Your Phone Dies in the Cold?`,
-      zh: `（翻译中）Why Your Phone Dies in the Cold？`
+      zh: `手机为什么在冬天掉电快？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1758,7 +1758,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why Your Voice Sounds Wrong Recorded?`,
-      zh: `（翻译中）Why Your Voice Sounds Wrong Recorded？`
+      zh: `为什么录音里的声音听起来不像自己？`
     },
     desc: {
       en: `English translation coming soon.`,
@@ -1779,7 +1779,7 @@ const articles = [
     tags: { en: ["Translation pending"], zh: ["\u7ffb\u8bd1\u4e2d"] },
     title: {
       en: `Why You Suddenly See Something Everywhere?`,
-      zh: `（翻译中）Why You Suddenly See Something Everywhere？`
+      zh: `为什么你突然到处都能看到同一个东西？`
     },
     desc: {
       en: `English translation coming soon.`,
